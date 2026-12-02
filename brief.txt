@@ -1,79 +1,106 @@
 *FX • Gold • Oil Brief* | Daily
-Wednesday, 02 December 2026 • 03:10 PM NPT
+Thursday, 03 December 2026 • 03:47 AM NPT
 
 *📊 Price snapshot* (vs prev. close)
-DXY: 104.75 +0.02%
-EUR/USD: 1.0864 -0.17%
-GBP/USD: 1.3022 -0.15%
-USD/JPY: 161.17 +0.98%
-AUD/USD: 0.6637 +0.35%
-NZD/USD: 0.5429 +0.01%
-USD/CAD: 1.4260 -0.15%
-USD/CHF: 0.8485 +0.84%
-EUR/JPY: 175.03 +0.77%
-GBP/JPY: 209.85 +0.82%
-AUD/JPY: 106.91 +1.28%
-NZD/JPY: 87.47 +0.98%
-Gold: 3,649.3 +0.60%
-Silver: 43.90 +2.56%
-WTI: 87.16 +0.87%
-Brent: 95.81 +1.08%
-US 10Y %: 5.054 +2.66%
-S&P 500: 7,404 +0.81%
-VIX: 19.74 +2.49%
+DXY: 104.84 +0.12%
+EUR/USD: 1.0840 -0.39%
+GBP/USD: 1.3013 -0.22%
+USD/JPY: 160.79 +0.74%
+AUD/USD: 0.6645 +0.47%
+NZD/USD: 0.5432 +0.07%
+USD/CAD: 1.4231 -0.35%
+USD/CHF: 0.8491 +0.91%
+EUR/JPY: 174.22 +0.30%
+GBP/JPY: 209.28 +0.54%
+AUD/JPY: 106.78 +1.16%
+NZD/JPY: 87.20 +0.67%
+Gold: 3,687.4 +1.65%
+Silver: 44.78 +4.64%
+WTI: 87.48 +1.24%
+Brent: 93.03 -1.86%
+US 10Y %: 5.076 +0.44%
+S&P 500: 7,401 -0.04%
+VIX: 18.38 -4.57%
 
 *🗓️ Next 24h — key events (NPT)*
-🔴⚡ Wed 01:15 PM — CHF CPI m/m (exp. -0.2%, prev. 0.2%)
-🟠 Wed 02:25 PM — EUR ECB President Lagarde Speaks
 🟠 Thu 02:45 PM — EUR ECB President Lagarde Speaks
+🟠 Thu 08:45 PM — USD ISM Services PMI (exp. 54.6, prev. 54.5)
 
 *💱 FX & central banks*
-1. Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels _(investing.com)_
+1. Asia FX: US Dollar strength threatens regional currencies - MUFG _(FXStreet · +2 similar)_
+   https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1hWV2otQ0FwanlLQ0ptQ1JpdmNnLWZBcXJUNTVJdC1lZ1IxUjBGR2QtRHJDd3g3ZDR4SERKU1RsX3p5cUxFdEJXcXF4TUhUSUxuYnBLU0dvMXNRMElRbUQ1cXlkTlJwRXREM1BRMmFjR3hQYUxLTW5LWEVWdUVmYmRiRWZLQlRscExOd0JXajNFVXlCTjJKbXAxNVBpcVRqTGR3ZklaZw?oc=5
+
+2. Measured ECB Response to Iran Shock Is Appropriate, De Cos Says _(Bloomberg.com · +1 similar)_
+   https://news.google.com/rss/articles/CBMiswFBVV95cUxPMUd1cjFmanlVQ3ZWRV9RaTFjM1c3Wjl1cXgyOXlnMzBCLXVQLTZPQmEtWDBkQ1lTRG54MTFYYzFoTFlQY0E4THNGWjVyakxUb2hxbTBWRUpSOEpxQ0sybVlrUVpXNWwwNkNNZ3BvQUNIVnEyNTZHTGxUNUpsX0ktbjNUQ18xdkx3Q3B2cFZ4eS1scEZHQVpwTGdfYjR5dnhrUlZkYlpUN1Z1LWhpbGZCSVZNUQ?oc=5
+
+3. U.S. Dollar Tests New Highs As Traders Bet On Hawkish Fed: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY _(FXEmpire)_
+   https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLVNVM20yYkdiR0pwLU04U0VtaGh1U18tQVpLcWZHTXlRM0F4R1E0MUxTdXlpRk13VWk0OVNYY2JPV2FmMUtVM1FaamtlMTZDQS10SDNzVG0wYU9UQndnV2hLZ0NlSzBlZ3VYVWNDSmdzYTdPQjE3TThCVnhWUzBkalB4UnR6a0ozNkJUbUtVX0xIbkM5WDFfQ2UydUJpX1o1OFh2My16QkdWRmlUV2g3bzZ2RTdOandYSzVFLS1nNnJtbS1LZ21uZmVYWEFlZzJkR2stQ3hNOHdRVkV4RmwxTnJGbUpheE0?oc=5
+
+4. XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets _(MarketForces Africa)_
+   https://news.google.com/rss/articles/CBMijAFBVV95cUxOUl9rWGkwcGhJR1RnMDB6TmQwV28zZ3A2LVB2Tm5yMmZWbnlQX1RlNjBtSW5rdjZCOWpuTm5GaklNTWFXRDRMV2MyS3ctVVZ4ZXc5aDR0ZWlOTUt2UDdvbG0tX3dxWVhKQlRTOGtOWmtKeXNtbW9EM3FldjFkSjRkMlhfcmZrbTFYaldwaw?oc=5
+
+5. Jefferson County youth showcase hard work at North Florida Fair _(ECB Publishing, Inc.)_
+   https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTJXemp2NFo5UjFtY1FldnZNWDUwQXpZT2x0VFJqblJJOUNIWVo1QXd2ZFJYZXNtcUhSWlNTMjVSMjctbDJtQTcxcHZ6dnNhaV9SbkF4c3Z3aDNDM3Q3UnNNRlZGMVRfSmE4WEZmSWlsS1VOZGJGZWdERWdxOVRVVXU2akdJbC1sMGtqR2h1dHJMUkZl?oc=5
+
+6. Dollar pinned at near 21-month high, yen consolidates in intervention territory _(investing.com)_
    https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338
 
-2. U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data _(investing.com)_
-   https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566
-
-3. Dollar hits nearly 21-month high, extending gains after best month since July 2025 _(investing.com)_
-   https://www.investing.com/news/forex-news/asia-muted-dollar-steady-near-20mth-peak-after-strong-nov-gains-5057432
-
-4. Treasury yields above 5% as ISM data keeps Fed hike bets alive _(investing.com)_
-   https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149
-
-5. US dollar rally momentum fades ahead of payrolls and Fed decision _(investing.com)_
-   https://www.investing.com/news/forex-news/us-dollar-rally-momentum-fades-ahead-of-payrolls-and-fed-decision-93CH-5059081
-
-6. Sterling today: Pound edges up as dollar rally looks stretched _(investing.com)_
-   https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-rally-looks-stretched-5057826
-
 *🥇 Gold*
-1. Gold steadies after slide as strong U.S. jobs data sustain Fed hike bets _(investing.com)_
+1. Gold defies 5% US Treasury yields as ADP miss lifts Bullion _(FXStreet · +1 similar)_
+   https://news.google.com/rss/articles/CBMiowFBVV95cUxPeklUMDk0cUZBR1NRSnM2WDMwamluX1AxR0RLWFZSWjFncUNqMEFyN0ZKb1Q0VEtUSGdiT0txand6eHBMQkVKQnljci03RFNha3IyYzcwSi12Q2dLRGNBR3NKenE2Z1p5ZjIxalZPdmtpS2lxeWFmWVpRSVF5MnFlRlJBZlBRTDRhQk1ULWFPQ1pVa3hZeDZjSEJNVkwyU2p5d0lB?oc=5
+
+2. Gold Price Forecast: XAU/USD Rebounds Off Support, While Goldman Sachs Cutting Gold Targets _(FXLeaders)_
+   https://news.google.com/rss/articles/CBMizAFBVV95cUxQRnBYRkY5X0k0YXNsajdaaUtCRVhkcFAwcDB4VmxoNHlPR0M1Q0czRVBBVldQQXlRSGdpdVVwV25JY2ZFUE5fTHFpd19pcUYzSERzc2N1QlhsSXY5ejN2SktVOUJsdnEyTndKbmFBUTVCS0gwWW5SVFBIeVE3RWZmRm5kTWp0UHF4MUNqUDUtNF9WQTJPcFllcklCb1lZTWdwWTRyN3VlSmJ4bl90bnFYMFZNc1JFQXViN2d5akszRkVoTkxycW84U1B0aWM?oc=5
+
+3. Gold prices catch a bid as $3,600/oz develops into a ’modest support level’ _(investing.com)_
    https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228
 
-2. Gold dips to kick off December a day after slumping to a three-month losing streak _(investing.com)_
-   https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852
+4. Gold price jumps as soft US payrolls data tempers rate hike bets _(Mining.com.au)_
+   https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iZ2h2c25sTFVJX3MtZ3J4dUFOYS1hbEJXRlBPOUpvOEpkQjRfRjNGZjhPenN2SWV6b0xzOHFVTVJTUlFYYWRRMk84clY2TkNadzNzaEJtZkE2Q1lSaHo1eDVxSjJKS3c?oc=5
+
+5. Silver Rate Forecast in India: Industrial Demand, Green Energy, and the Rupee _(Impakter)_
+   https://news.google.com/rss/articles/CBMinAFBVV95cUxPNUp5NmdzNEdzTHJVU3FybUhnREY5NWdXa19UdVZ2YTBKcnk2SnlwdThMZlJJd09BVlFPT1VRa3hFYzFLQmk1Q1VGNXB2VWZ1ZHQ0XzAyd1pGTjJNdGg2bGd5bkI2TWdNUlBiUWx6Z3lwWGFCUXFpUEJQYTBfczBwWTZqZ2dRejQ3ZlVSTDlVdTRld09iaTBuYnFONU8?oc=5
+
+6. RBI Lifts Domestic Gold Share Above 84% as Global Repatriation Tightens Bullion Supply _(VT Markets)_
+   https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ0pDM3ZHdTVjU2t0c2tsMGh1STZqcFFvbW90SFYxZTd6LVEzVDYxY0FJbHRia0JHeU4tSU1ibjRCTHo5cmRvb1p1MnBfSDNZNFdLQnc0Zmd6Z1J6TC00Nll3dG4wT2Q1SEFVb1h6ZnNuVXh2czNGMC05bUZPNk9GN3ZTQ3dIQks0OTVkSkgzczBjY2hxWm1acUpBb0p0cmdXTkJkNUdaUVcyZHdUS0RaeXE0QmctMEUxTk96QXM1QVdtZ0dKa01EdVdVdDZpSkk?oc=5
 
 *🛢️ Oil & energy*
-1. Oil prices rise about 1% on shipping attacks in Strait of Hormuz _(investing.com)_
-   https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200
+1. New 3D Platform Could Make China's Fast Nuclear Pipeline Even Faster _(oilprice.com)_
+   The world needs more clean energy, and it needs it fast. As the artificial intelligence boom causes energy demand curves to skyrocket around the world and decarbonization deadlines draw ever closer, a rapid scale-up of…
+   https://oilprice.com/Alternative-Energy/Nuclear-Power/New-3D-Platform-Could-Make-Chinas-Fast-Nuclear-Pipeline-Even-Faster.html
 
-2. Kenya Launches Oil Production After Nearly 15 Years of Waiting _(oilprice.com)_
-   Kenya is entering a new era as a commercial oil producer, with production from the Lokichar Basin scheduled to begin today and expected to reach 20,000 barrels daily before gradually rising to 50,000 barrels daily,…
-   https://oilprice.com/Latest-Energy-News/World-News/Kenya-Launches-Oil-Production-After-Nearly-15-Years-of-Waiting.html
+2. Georgia Tech football signs in-state talent as Brent Key rebuilds _(The Atlanta Journal-Constitution)_
+   https://news.google.com/rss/articles/CBMikgFBVV95cUxNODdBNDlPTG93THgwTTdUdkxKaUg2OS1JZk5fdlAxb191RERtOWo5bm1QaERsd01VX2pzUnJRR0F2ajNBRzg3NVYyTEpoT29KaFk4SzhyRW9pTFh3RkRDQkxuUTZiS1hEQmNFZUxoczJSdkFkOWc2SUxNNjIyeVlMU2duSjhGZlpDMmhpdlF5MmRmUQ?oc=5
 
-3. Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports _(oilprice.com)_
-   Crude oil prices extended a climb that began earlier this week as tankers keep hitting mines set in the Strait of Hormuz by Iran every day. Per the latest update from Tehran, three tankers struck mines on Tuesday. At…
-   https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Threats-to-Gulf-Oil-Exports.html
+3. ExxonMobil restarts Bakken crude output impacted amid quality snags _(Quantum Commodity Intelligence)_
+   https://news.google.com/rss/articles/CBMirwFBVV95cUxQVlY5NHpvczl2bnA4dFBYNElCM1B2ZTliVTUyQ3ZOV20wejBuWlhJRi1zS3FMT2pJQ2xjOGR0WFdpbC1XS3JlV21Zc1BDaEc0TndtWWVTX0puT1g0WjZYaWVuN2hyMVFtLW8zZ1BpZ09YX1RZU0l2TDZSQlNDcXMxazdGa1hZWjUzeURaam1TbTA2RVpJZlhUWEc2eGJrRjZVZ3RVYlZDeTBRR3hDZWpR?oc=5
 
-4. Legendary Investor Warren Buffett Dies at 96 _(oilprice.com)_
-   Billionaire investor and philanthropist Warren Buffett died Tuesday aged 96, leaving a legacy of simple yet effective investment strategies focusing on realities and due diligence instead of hopes and expectations—an…
-   https://oilprice.com/Latest-Energy-News/World-News/Legendary-Investor-Warren-Buffett-Dies-at-96.html
+4. Canadian financial close: C$ strengthens with crude oil _(The Western Producer)_
+   https://news.google.com/rss/articles/CBMimwFBVV95cUxPSkJUSUR6cVlDSUt2TGpxaHlPOW94RXJJcjd3al9GbXVUVVoxbVdQbmpQR21fbF82QS0tWVVZVnI1OTJSSXJ5RllneU0wdjJiM3lzdUJtdWd0bS1TdjhhZzRqRWFrTkVvTGRmRXJUdzVKdFd0Ql90Q1RZemJSakE3M2F0SzlwRXNvLUNxMG0zV245WHBqVW9TWTRmSQ?oc=5
 
-5. Oil steadies after 5% rally as tanker attacks threaten Gulf crude exports _(investing.com)_
-   https://www.investing.com/news/commodities-news/oil-steadies-after-5-rally-as-tanker-attacks-threaten-gulf-crude-exports-5060172
+5. US Equity Markets Mixed Amid Rising Government Bond Yields, Crude Oil Prices _(Moomoo)_
+   https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTZEajl5aG4yVzE1aHI4SGVsQ3Bfb2hnOTFwcWZCbkEtUDhKOHhHUW5BeFNtVm1rX2w3QnYzZzB0Yzdha2JsRnJmV281ZzJRbXRTM1pXUUJyQ2N4eVJSVWdQNVdLdWV4ZVhJVHFwX1FFSndoc3VqbzVxLUpMU09tVzl5cWF2Y00taXAtNmxQbHBCOFlvemV1VHlJVWZKeTU3c1BtcDNYYXR5aU1n?oc=5
 
-6. Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand _(oilprice.com)_
-   Argentina’s YPF this week announced a decision to move forward with a liquefied natural gas export project that would cost over $50 billion and produce 12 million tons of LNG annually. The decision comes amid a…
-   https://oilprice.com/Energy/Natural-Gas/Argentinas-51-Billion-LNG-Gamble-Is-a-Bet-on-Asian-Demand.html
+6. Worker injured in fall at Brent Spence Bridge Corridor jobsite, officials say _(WLWT · +2 similar)_
+   https://news.google.com/rss/articles/CBMimgFBVV95cUxPOTRGM2o2NkxBVnhUVU1TYlF6MFhGbFZvNXkzXzQ4bi1rSFZUbHJVeUpZMU9QaE14NFVkdzVva0p1Rmc2Nk5jQUNTMmU2VE1iUFI4QlpxSVVYRncyQ0pYWGxucTFjTjdhaGNDWV82UGhsb3p1c1JEN3pNdV9XUEx4QlRpeUI1ejhaY2Y4RTFneVZqRXg1WEZKeU5n?oc=5
+
+*🏛️ Politics & geopolitics*
+1. US Government Shutdown on Dec. 12, 2026? Prediction & Odds - Politics _(OG Prediction Markets)_
+   https://news.google.com/rss/articles/CBMidkFVX3lxTFB4TTRDQVNMREhjMFc1UjUyZTVTbk9VdkkzOWRWWXNEQ0NzandKeVV2UEhWRGU2azF1a1R1VVJxVmU5WG9iQVRvRVlndHlsTmxYQmtPMlRJYVFrYU9CRDI5aFJaUFZ4Xy1lak1aTHlybWR0eUtITmc?oc=5
+
+2. Which Funds With Oil And Gas Exposure Fit The Iran Oil Risk? _(Yahoo Finance)_
+   https://news.google.com/rss/articles/CBMiiwFBVV95cUxQalBsQVBnZWpoZVY3Ulp6TzdENDRXeExBT0t1THJxT1BoRGVTYllFMExMTG5Pc0ZpS0ZMTmx5ZzJNZDJaYlZ2RGxYUFFjY2JNdDQyaEZRN01TQ1ZzQWMwRzl3dTVzb3VoYlFfOXpWM045TVU0OXl2WGlsV3gza21WYTFiVnM0Ni1ZUnF3?oc=5
+
+3. Bengaluru North cleared to raise Rs 200 crore for corridors _(Urban Acres · +1 similar)_
+   https://news.google.com/rss/articles/CBMiekFVX3lxTE1hOGJLWUFmY1hycExjZVpsU0gwNUd0QWZ0bUl2dk1GNWtNWDdWNF92b25wN3JNOV9FRy0zd0hvVGtBeHRaWTB5emtIVGdDb0lneEd4ekJodFJCa2trQXFyOHhTYXZZTFk5NTYwbWpFQkRtOEZ3SkNad3h3?oc=5
+
+4. EXCLUSIVE: Exxon inspects large Venezuela oil project in which Russia has a stake, sources say _(Reuters · +1 similar)_
+   https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3JZNGo0VWUzYmV6U2laZEhUbFlIWXIzWnAyVDBiZXFXb1ZWaXktMjZzaEEtdEwzbGtIZzdleUF0eTkzVUFBWWhWVy1kYmo3QWJ3SGlBVzB0a01kQjdKaHE5cWpFUUhwTkk2anE2bW80VkkxdDZIS0JHeGREdVpEN1J3Qm90bmk0T25mejNqTS13T2xDa3RERGpzY1hjU2RXQXh2RnM5YVFoX0FGLTc5OTJ5eDZwQlBGeHE4OHlseWNKVE1LZXJvUw?oc=5
+
+5. Exactly 100 days after the US imposed economic sanctions on Iran, how much longer can it hold out? _(Vietnam.vn)_
+   https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW1xTUl6UHVDanJoVU1EbHRYYTF0VGZtWGdRdDFjN0FGNmhYRUtSbmYzNG9KbTc1TGZEX2REdlI1UGM3a0o3X3FNRGpqZlc3M2Ezb0M0bUs3VlA5amZPYXBjSnRYcE9nQVgzZ2lhQmtNZlc0b1BMa2RDbFZGYkxzMEpTS1BkS2RxMjhKZUp6a21CZ1AzZ01XaXhxcw?oc=5
+
+6. Russian diesel imports reached their highest level since 2006. Not long ago, russia was the world's largest exporter of diesel _(Ukranews)_
+   https://news.google.com/rss/articles/CBMiywFBVV95cUxORUltcGNOWDNYOEpTWTgzVG9xcU5Ra2tSNzRfSHZLMU0tbnRmQmJ3TXp4cVJ6SEN0SW9OUjRUQXdGeGxFODdUdzJIc2V6clpaYUU0TnRIWHI2R3UzY19kZ0VFUDY0RjlraWJ5djZYQ2N2bk83QW9ncXhhVjBncUlwSU4xcnpaMkd3c3E4Q0FuVnpwWHRTNFFIdVNtZXYwZTFnUGotZkRxUWQtX0tDNmRUdThSRGhybmZ6dzZPc190Y1BLd2RPcG5ZZWszUdIB0AFBVV95cUxPaGhKdXNrYlpVRzUycUVlWWhyenFZWWlqTWhRSkxZVHU5NllvMjRXcGxod0ZkUEU0cGg1N3puM1Zvc1JFWlVXTE5uSFY5Sl94bTdKUXZzODZ5T1NqVjRLN2NmbTFZeGVld0FyN3AtWDB2VmVMTzVaVHVYUlo0azVCRUhYd0U3Z1V6UzA5MTByZ3BpQ0JYRHdjamZOVm04TU92cGFmc29HS191OVJ5RzV3THpLWlVMc2dsR0lMdVZZdjY4bUR1NWxCMW9lQzM1QVdN?oc=5
 
 _Sources: Yahoo Finance, Forex Factory, FXStreet, Investing.com, OilPrice.com, Google News. 🔴⚡ = top-tier release (rate decision, NFP, CPI, PCE). Where several outlets report the same event, the most trusted is shown. ⭐ ratings and summaries are AI-generated. Information only, not investment advice._
