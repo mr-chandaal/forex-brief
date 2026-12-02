@@ -1,129 +1,79 @@
 *FX • Gold • Oil Brief* | Daily
-Tuesday, 01 December 2026 • 10:23 PM NPT
+Wednesday, 02 December 2026 • 03:10 PM NPT
 
 *📊 Price snapshot* (vs prev. close)
-DXY: 104.64 +0.24%
-EUR/USD: 1.0864 -0.63%
-GBP/USD: 1.3016 -0.61%
-USD/JPY: 160.38 +0.51%
-AUD/USD: 0.6636 -0.18%
-NZD/USD: 0.5427 -0.64%
-USD/CAD: 1.4251 -0.01%
-USD/CHF: 0.8465 +1.19%
-EUR/JPY: 174.19 -0.15%
-GBP/JPY: 208.74 -0.10%
-AUD/JPY: 106.40 +0.32%
-NZD/JPY: 87.01 -0.14%
-Gold: 3,630.0 -0.98%
-Silver: 43.45 +1.23%
-WTI: 86.34 +4.78%
-Brent: 91.94 -3.89%
+DXY: 104.75 +0.02%
+EUR/USD: 1.0864 -0.17%
+GBP/USD: 1.3022 -0.15%
+USD/JPY: 161.17 +0.98%
+AUD/USD: 0.6637 +0.35%
+NZD/USD: 0.5429 +0.01%
+USD/CAD: 1.4260 -0.15%
+USD/CHF: 0.8485 +0.84%
+EUR/JPY: 175.03 +0.77%
+GBP/JPY: 209.85 +0.82%
+AUD/JPY: 106.91 +1.28%
+NZD/JPY: 87.47 +0.98%
+Gold: 3,649.3 +0.60%
+Silver: 43.90 +2.56%
+WTI: 87.16 +0.87%
+Brent: 95.81 +1.08%
 US 10Y %: 5.054 +2.66%
-S&P 500: 7,392 +0.64%
-VIX: 19.91 -9.34%
-
-*🔥 Top-rated stories*
-⭐⭐⭐⭐ If we can't export oil, no one else can, Iran's chief negotiator Qalibaf says _(marketscreener.com · +2 similar)_
-   📊 Oil ↑
-   https://news.google.com/rss/articles/CBMixwFBVV95cUxOb0lSem9MbzBLTEZCNUJOTGJYZVI1dExOZGlWWUxtVjViSDZPWmluVnFySnUyY3pEcVBWUW9objZoczlYRWJDalJ0NGRsMlUyb0pZUi1zZzZLZWhRSDVIdXQxVzlYT1pzODFnalhwRldYMktMUGpkYjQyRzN2c3N5MDBqSWtJNGRvcWlBMTdLMHV5MGI0WmFkd2VuNzZjdEdCTDVHYUgtQkxBN1lkV1ZWQVp2c0hCQV9zeGxnM1FrSDMwQmdmWlNn?oc=5
-
-⭐⭐⭐⭐ Iraq Signals to Oil Majors It Wants Output Boost Amid OPEC Spat _(Bloomberg.com · +5 similar)_
-   📊 Oil ↓
-   https://news.google.com/rss/articles/CBMitAFBVV95cUxQajE3dGlnRlJfYWcxd3YxcjdEc2NPWHJpM2FKdHloSWQ3YmVWanR2ak1qaFJCS18yZWl1dzd3VmxoQmJKb2Y3cUVXY1h6RDhwNld3YnpjOURPVklSdVpwNHZWVFRhNHVDZmlXZjZadHYyWk5Sc2tvSGJYX2hiVkE1bE1selB1WjU5SVV6M3BQVWQ4a2Q3R1JwejBqbUdENGhWNWYyczNnVGx6T1BWQWdLdndNSDA?oc=5
-
-⭐⭐⭐⭐ Oil Prices Climb as Iran Intensifies Attacks on Tankers _(oilprice.com · +9 similar)_
-   📊 Oil ↑
-   Crude oil prices moved higher today as Iran stepped up attacks on tankers in the Strait of Hormuz, deepening fears of an extended export disruption. At the time of writing, Brent crude was trading at $91.91 per barrel,…
-   https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html
+S&P 500: 7,404 +0.81%
+VIX: 19.74 +2.49%
 
 *🗓️ Next 24h — key events (NPT)*
-🟠 Tue 08:45 PM — USD ISM Manufacturing PMI (exp. 55.0, prev. 55.5)
-🟠 Tue 08:45 PM — USD JOLTS Job Openings (exp. 7.44M, prev. 7.52M)
-🔴 Wed 06:15 AM — AUD GDP q/q (exp. 0.5%, prev. 0.4%)
 🔴⚡ Wed 01:15 PM — CHF CPI m/m (exp. -0.2%, prev. 0.2%)
 🟠 Wed 02:25 PM — EUR ECB President Lagarde Speaks
+🟠 Thu 02:45 PM — EUR ECB President Lagarde Speaks
 
 *💱 FX & central banks*
-1. ⭐⭐⭐ Treasury yields above 5% as ISM data keeps Fed hike bets alive _(investing.com)_
-   📊 USD ↑ | Gold ↓
+1. Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels _(investing.com)_
+   https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338
+
+2. U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data _(investing.com)_
+   https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566
+
+3. Dollar hits nearly 21-month high, extending gains after best month since July 2025 _(investing.com)_
+   https://www.investing.com/news/forex-news/asia-muted-dollar-steady-near-20mth-peak-after-strong-nov-gains-5057432
+
+4. Treasury yields above 5% as ISM data keeps Fed hike bets alive _(investing.com)_
    https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149
 
-2. ⭐⭐⭐ Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter _(Bloomberg.com · +4 similar)_
-   📊 GBP ↓ | EUR/GBP ↑
-   https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3JxOHlLZ3YxWER4UWVndVo0X3AwcGdMVWpWLVlISEY1enFBeUJKaTAwLTZLUEZQLUtiaktqdXdNTnFkZW0xM3dFWjhHWVJIX1VTeHRmWDBrUDhfMG1McUhCWDdVR3JHTnFFZkxQQ1JEQlhqLVZPMnI3SHBxSE1NZFQ2VlRiZ21kb2VsLXI0RXRNX2FFSFRmbEMwM0p4R1dBb1JIUlNxZGNPcFNDdEdINllsZmVfdXREdFFORw?oc=5
-
-3. ⭐⭐ Bowman: Fed set to finalize 'Basel' bank capital rules by end of year _(Reuters)_
-   📊 USD ↔
-   https://news.google.com/rss/articles/CBMipAFBVV95cUxPVUl5ZXZIOXBBRWZWbkt2clNNeFQ3bUtfamVzUFh4QjhRUEl3clctSjB2U0VtekhkOTV1dVRFcGZUZW5pUFFDUGtZT05YMTljWmRCUmFPRnI2UnRKRHB2NWxSTXBpMldKaUw2VHhPcjZKM3I4RlE4ZXpRaENYWU8zcXh0SDJtMUZvb0lycHlZNk9DZXV1ZXE0eXlFdnZwd3Z0aGxiSQ?oc=5
-
-4. ⭐⭐ Resurgent US dollar pushes FX forecasters' weakness calls further into 2027: Reuters poll _(Lexington Herald Leader)_
-   📊 USD ↔
-   https://news.google.com/rss/articles/CBMibEFVX3lxTE9IVWo3OFJEdjlmM0NWOHJnaG5NVTZpR3ZGY09DakJUZi1kMlo0UVNqcmhtam4yVjQ4VFA1OElCYnhqVERDZkxoaV9UOGJ2UUJCWFJXTFQ1bDVKWUFqVkFvVC12ZFBTVDl5VlNGNw?oc=5
-
-5. ⭐⭐ US dollar rally momentum fades ahead of payrolls and Fed decision _(investing.com)_
-   📊 USD ↔
+5. US dollar rally momentum fades ahead of payrolls and Fed decision _(investing.com)_
    https://www.investing.com/news/forex-news/us-dollar-rally-momentum-fades-ahead-of-payrolls-and-fed-decision-93CH-5059081
 
-6. ⭐⭐ ECB digital euro initiative draws interest from 130 institutions _(Cryptonews.net · +3 similar)_
-   📊 EUR ↔
-   https://news.google.com/rss/articles/CBMiWEFVX3lxTE51OGNiclBJbmZpaWl2THpOYnZhNmNRTGVwWmo2MG8tdmRyeHhCeTRNakNvMmI3Y2tzN21GU051TEt0dnpacUl6S2ZtMzFBYVZxeFhNeTZiM3Q?oc=5
+6. Sterling today: Pound edges up as dollar rally looks stretched _(investing.com)_
+   https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-rally-looks-stretched-5057826
 
 *🥇 Gold*
-1. ⭐⭐⭐ Gold price hit with more selling pressure as rise in job openings support rate hikes _(Kitco)_
-   📊 Gold ↓ | USD ↑
-   https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTVqMmsyeXFkRGVJSldtSGNPR0FiM3FPOXR6UHNEdFlCc21TYlI4R0lqR19XYjJxY3cybm4wV1hHZktYY3F4X3JJUnM4Z1cyRTFrM0luRGVhN21nUGtYYWNBTFRxekVEUl8yMVNKNTZQMXlfTGxPSVhfQ2lmUThmODU1VFptcXl4VFFmYnZtQmRQUjdnNDVlZzBhbUdsZDJfMUhoS1k4cW0zcjR3Z3ZUeDVCb0dIbktHTUxj?oc=5
+1. Gold steadies after slide as strong U.S. jobs data sustain Fed hike bets _(investing.com)_
+   https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228
 
-2. ⭐⭐⭐ Gold price turns negative after ISM Manufacturing PMI dips to 55.4, prices moderate _(Kitco)_
-   📊 Gold ↓ | USD ↑
-   https://news.google.com/rss/articles/CBMitgFBVV95cUxQaG9fQVRBSEoxZElUdVNYTnFsWjB2X2dwMEJ5MEYtall6TDI0YnJPNXRCWHVfcG9GWmsyb0JKbko4RjZYcEd3QXZDVTZNTVNRZFVKS0l4dUtCYnl6UVAwZjlCcWhHS2JNckpNXzZIRVNNdmhOU3ROTmdEaDRPaEZRUU53cGd6WktXNmdwemZGOFI0ZGtMTHl5VXl0NUdqRE5ERTExaTVYYnRuLXcwMWNudWEzakJXdw?oc=5
-
-3. ⭐⭐ Gold steadies with U.S. data deluge this week in focus _(investing.com · +3 similar)_
-   📊 Gold ↔ | USD ↔
+2. Gold dips to kick off December a day after slumping to a three-month losing streak _(investing.com)_
    https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852
 
-4. ⭐⭐ Gold’s rebound: what the data says ahead of the December FOMC _(investing.com)_
-   📊 Gold ↔
-   https://www.investing.com/news/commodities-news/golds-rebound-what-the-data-says-ahead-of-the-december-fomc-93CH-5059013
-
-5. ⭐⭐ Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold _(FXEmpire · +2 similar)_
-   📊 Gold ↓
-   https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDJtU3IwRExDaWFIZ2NfckJWenBRQUl3TEJSVmVvaTAwQmhKMHdGb3p2Mjk2U0Z3VHJRS0o2a3lpeGRQeDE0eE5iNWxjU2dJQUIwQmpJd0hXRnlMbnZyUkhyWXdfc3hiNWEyZ2JFallDcHFET0xZZldmMTI3RklxX3Zta3NMVkpBZHlQOWVYalJ3WWRKaUttYS1Rdk9xaU1KLUdHRGtWU2gxRzJyVEFxTg?oc=5
-
-6. ⭐⭐ Gold Analysis: Is the XAU/USD Recovery Running Out of Steam? _(FOREX.com · +1 similar)_
-   📊 Gold ↔
-   https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRUo4UnluY1MwZXFwemhvM1ctdGJTZ0xrSFhuTlFsSEpEOEM5dVFjWWd6MXFiUnhtdV9KYzhCakE4TEowbHhaaGU4elJSWnhNaVhDVU9HMEhzTUJYLWpkZWRCbDdQMV8tWmR2cFBTQ3BfSmxwQ1puSVV2UjV0blAxbHMwb3dFM3FzaGpKNk9nWW95eGhTN0c3dVFpT19xcVlkR2JDMUxhUUs?oc=5
-
 *🛢️ Oil & energy*
-1. ⭐⭐ Europe Wins the Race for U.S. Spot LNG as China Steps Back _(oilprice.com)_
-   📊 Oil ↔
-   Europe is currently beating Asia to get its hands on spot LNG supply from the United States, as the European price premium over Asia hit a four-year high. Traders are sending more LNG cargoes to Europe right now as the…
-   https://oilprice.com/Latest-Energy-News/World-News/Europe-Wins-the-Race-for-US-Spot-LNG-as-China-Steps-Back.html
+1. Oil prices rise about 1% on shipping attacks in Strait of Hormuz _(investing.com)_
+   https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200
 
-2. ⭐⭐ Oil Markets Have Become Dangerously Comfortable With Tanker Attacks _(oilprice.com)_
-   📊 Oil ↔
-   Brent slips to $95 as tanker attacks fail to rattle oil markets, with traders increasingly focused on Houthi strikes against Saudi energy infrastructure. The Oil Glut Is Looking Smaller Than Feared- Ever since the…
-   https://oilprice.com/Energy/Crude-Oil/Oil-Markets-Have-Become-Dangerously-Comfortable-With-Tanker-Attacks.html
+2. Kenya Launches Oil Production After Nearly 15 Years of Waiting _(oilprice.com)_
+   Kenya is entering a new era as a commercial oil producer, with production from the Lokichar Basin scheduled to begin today and expected to reach 20,000 barrels daily before gradually rising to 50,000 barrels daily,…
+   https://oilprice.com/Latest-Energy-News/World-News/Kenya-Launches-Oil-Production-After-Nearly-15-Years-of-Waiting.html
 
-3. ⭐⭐ EU Moves to Strengthen Carbon Border Tax Rules _(oilprice.com)_
-   📊 EUR ↔ | Oil ↔
-   The European Union member states and the European Parliament on Tuesday reached a provisional political agreement to strengthen and extend the scope of the EU’s carbon tax rules to include iron, steel, and aluminum…
-   https://oilprice.com/Latest-Energy-News/World-News/EU-Moves-to-Strengthen-Carbon-Border-Tax-Rules.html
+3. Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports _(oilprice.com)_
+   Crude oil prices extended a climb that began earlier this week as tankers keep hitting mines set in the Strait of Hormuz by Iran every day. Per the latest update from Tehran, three tankers struck mines on Tuesday. At…
+   https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Threats-to-Gulf-Oil-Exports.html
 
-4. ⭐⭐ Crude Oil Price Forecast: Rising Supply Could Limit the Recovery _(FXEmpire · +1 similar)_
-   📊 Oil ↔
-   https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWptaTVXRnFBWVRGM2pfUnBfbGlLdGh4cUNGQ1pCYWlxXzVMU01KZjVmUUZKUlZUR2NhVmMwTlc2akZQWkVweVIxNzlSS21CUUc5Z0RucGVpS2gwdC1NY3VhNkNHQTV2NTVhZEtsc2NMZVJDelNHTUdTS21FUE0yQUlpMW1wbk5UMWFha3JEcXA2N215QTU5OUt3ZTVYVlFDdWZwRjc1bVI0RWNDVFdmT2lZeTY?oc=5
+4. Legendary Investor Warren Buffett Dies at 96 _(oilprice.com)_
+   Billionaire investor and philanthropist Warren Buffett died Tuesday aged 96, leaving a legacy of simple yet effective investment strategies focusing on realities and due diligence instead of hopes and expectations—an…
+   https://oilprice.com/Latest-Energy-News/World-News/Legendary-Investor-Warren-Buffett-Dies-at-96.html
 
-5. ⭐⭐ Euro zone banks may have yet to see worst of oil shock, ECB says _(Reuters · +2 similar)_
-   📊 EUR ↔
-   https://news.google.com/rss/articles/CBMirwFBVV95cUxPcnpuYmMxdTdKc2xFcnlIbDRMT3l4NHpfSDVTYk5YWmNCWEhwVHRMeFlMMm9CUm9GcnZyMHplaWdVWkduaXZFTWNud2xTTy0wUmszZWYwa1poNjFMQWs4d1hacFZaYzJaSjVkcVhYUElsWGhfaGhfeFlERFdVRXd5Vm1WUXZRazQxMTlORl9UbGd5UC1BYUI3c0NHR1lTV3YyOXJKcGlZMXNaeHB2OXlZ?oc=5
+5. Oil steadies after 5% rally as tanker attacks threaten Gulf crude exports _(investing.com)_
+   https://www.investing.com/news/commodities-news/oil-steadies-after-5-rally-as-tanker-attacks-threaten-gulf-crude-exports-5060172
 
-*🏛️ Politics & geopolitics*
-1. ⭐⭐⭐ S&P Revises Outlook on France’s Credit Rating to Negative From Stable _(WSJ)_
-   📊 EUR ↓
-   https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkt2bUQtb28yT0J1Y1dOcDVydDNsRG9zbEVuUFNVMzRvR25vNGRScm5CdEpsZlNNek9CT3VqX0txUGNlRk1PaFNXTlZ1TlJja3FUcDFhbEVCcHMzcUNIUnQzSlpwNjZ2TGxuek5IWXBSVV9WTXFBTEVkSWJ1VlVUWmlmZlQxYzAwMmlzV0lUd1lMNjFETkZ3WGY4MWxhM2xQZEYxaWs4aDFEaTBhZWc?oc=5
-
-2. ⭐⭐⭐ Western allies to weigh more ship boardings to disrupt Russia's shadow fleet _(Reuters · +1 similar)_
-   📊 Oil ↑
-   https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3NrdFpOV25wVldyWWwyMWhWMFZBMXB0TXFreVVNUlNKeHpDN1FTT1JOYnBrV1FHN0h0dzZIOUVMR3B1d0c1Rk1tT2diMldMMlRHUGxRTTY3dGJ3aF9sWTRtTUNNbVVsUXhrR3ozYmx6OXlETHlEQlZqS1B2eEFsbThOdm9XUlFMWmdrMFdIQ1RhSTlvRlFkVDhHdWZrRFI1ZV8zaEZVajMtRjFmYmtPQnhkbENYMUd1Rmc?oc=5
+6. Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand _(oilprice.com)_
+   Argentina’s YPF this week announced a decision to move forward with a liquefied natural gas export project that would cost over $50 billion and produce 12 million tons of LNG annually. The decision comes amid a…
+   https://oilprice.com/Energy/Natural-Gas/Argentinas-51-Billion-LNG-Gamble-Is-a-Bet-on-Asian-Demand.html
 
 _Sources: Yahoo Finance, Forex Factory, FXStreet, Investing.com, OilPrice.com, Google News. 🔴⚡ = top-tier release (rate decision, NFP, CPI, PCE). Where several outlets report the same event, the most trusted is shown. ⭐ ratings and summaries are AI-generated. Information only, not investment advice._
