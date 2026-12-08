@@ -1,63 +1,107 @@
 *FX • Gold • Oil Brief* | Daily
-Monday, 07 December 2026 • 02:41 PM NPT
+Tuesday, 08 December 2026 • 06:31 AM NPT
 
 *📊 Price snapshot* (vs prev. close)
-DXY: 104.70 -0.19%
-EUR/USD: 1.0855 +0.39%
-GBP/USD: 1.3014 +0.37%
-USD/JPY: 160.48 -0.29%
-AUD/USD: 0.6605 -0.23%
-NZD/USD: 0.5401 +0.22%
-USD/CAD: 1.4203 -0.49%
-USD/CHF: 0.8513 -0.18%
-EUR/JPY: 174.16 +0.08%
-GBP/JPY: 208.83 +0.09%
-AUD/JPY: 105.97 -0.51%
-NZD/JPY: 86.64 -0.08%
-Gold: 3,820.0 +0.97%
-Silver: 46.28 +1.32%
-WTI: 84.69 +1.85%
-Brent: 93.25 +1.77%
-US 10Y %: 5.022 -1.06%
-S&P 500: 7,297 -1.47%
-VIX: 22.04 +1.71%
+DXY: 104.67 -0.21%
+EUR/USD: 1.0873 +0.48%
+GBP/USD: 1.2993 +0.06%
+USD/JPY: 160.29 -0.28%
+AUD/USD: 0.6569 -0.26%
+NZD/USD: 0.5402 +0.44%
+USD/CAD: 1.4251 +0.15%
+USD/CHF: 0.8524 -0.14%
+EUR/JPY: 174.25 +0.18%
+GBP/JPY: 208.27 -0.21%
+AUD/JPY: 105.27 -0.56%
+NZD/JPY: 86.55 +0.14%
+Gold: 3,797.3 +0.37%
+Silver: 45.50 -0.40%
+WTI: 81.14 -2.42%
+Brent: 89.42 -2.41%
+US 10Y %: 5.004 -0.36%
+S&P 500: 7,223 -1.02%
+VIX: 23.26 +7.34%
 
 *🗓️ Next 24h — key events (NPT)*
-🟠 Mon 03:00 PM — GBP BOE Gov Bailey Speaks
-🔴 Mon 07:15 PM — EUR ECB President-Designate Hernandez de Cos Speaks
 🔴⚡ Tue 09:15 AM — AUD Cash Rate (exp. 4.85%, prev. 4.85%)
 🔴⚡ Tue 09:15 AM — AUD RBA Rate Statement
 🔴⚡ Tue 10:15 AM — AUD RBA Press Conference
 
 *💱 FX & central banks*
-1. Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions _(investing.com)_
-   https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906
+1. The Federal Reserve's interest rate decision is imminent! A December rate hike is all but certain, with market focus shifting to how long elevated rates will be maintained. _(Moomoo · +2 similar)_
+   https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXVLWmtEaUt0U3dJSElvazNGQ2xfc1FnM3dFbHVQeS1rdkxFNTZ3TWIzTTdDSmlhNEpRdzVReU9leW14N240c1ctR05QaHVzQTlIN2stOUl6NnV2YjZvYTlsY3ZDWlRuY2tLbWxDZC1VX1NFLXlzNGtoREM0UFJwTEd4Y0FSbHpZSWZ4NlZpRzlmakpuZmVaWjJwU2VXQ0djdW9fSw?oc=5
+
+2. U.S. Dollar Retreats At The Start Of Fed Week: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY _(FXEmpire)_
+   https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSTVWdnB6d05RV1ozMWFSZnVET3k3MGY3WGcyZWx2WFNwZkVBQnZzOVVobktYdW52aFNkc1ZNNXNYZ01UUGdMY0pvckhiRjRxZV9JbzItQ01KN3NDaGVEeVhMMTJrRzV1YWt3NGgyWTVRMmJIWnV4cVk1Yy1abG9mdmpPZ0puUlhzLThnYmM1VWQ0NXJ0NXRBcVQ2a25Rd3k5eVJrMDVLMW9wNkF2M05xUGs5bm1DRFFNMzU5WERGQ2xCSFUya2lZSmF5RU1FdEVqOG83enAzVQ?oc=5
+
+3. EUR/USD Tries to Claw Back from Oversold on Daily, Weekly Charts _(FOREX.com)_
+   https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUdvNmFIVk9SNFhWdHkyUGk3SXNjT1czX2JzNDR5RmJPcVBQVExhWldsekdYVy1hdFI1VnFvOGZQbFF6QnlyT1VodkpUYk80THVyb3RlbURROTh6eVNtN0h5bzhJOFNCWlFELVRkSkcwbmFiazdRVTVjWmJRRThjTjdNb0VFSzloMjQxcWhJbjJCR3ZHeGd1bWQ3Y2s4QkVCejdMVTZfdHVZYTdfNmxR?oc=5
+
+4. What FedNow’s global focus does for the US dollar _(American Banker)_
+   https://news.google.com/rss/articles/CBMimwFBVV95cUxOSWkxdHNyWUNxbmJTc2NSWGlZdnBUV0FMbkZqemxKc0xlRmhYMTU2cTdrMUdaSU1QUk1RQmFGenVOaVVXRTN0QjBNZVFTR3I0ZldpQnNVdHJDX2FCbnlBVm5nR0M1d3RDdDFzNzZ4R3VLbHZ1a3dqYUJqaVNKbmlKWVBvejdhR2F2TjVnNlUwZG1GT09odDJfb3NaWQ?oc=5
+
+5. U.S. Fed interest rate decision looms, global markets brace _(Ticker News)_
+   https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUhBa3B6WFplYTJIeHRwdTE0SGhVM3c1UHhsNzlMYl9rWmJSR1Nkb19pLVJ3empjX1R4ZUJfY3Z5QmtOOXlxWGYzZlNJbEJDaWRZRk1wMnMzZFJWX1pPV3BaWS1CQU03Z2Z2dnllRFJLUXpCQkdmektuaU0xVUQzdUJlRWQ0OHdNTUhWQ0lWU1FMT3c?oc=5
+
+6. ECB reviews euro zone banks’ plans to withstand AI-powered cyberattacks _(Crypto Briefing)_
+   https://news.google.com/rss/articles/CBMidEFVX3lxTE5RNWg5MmNfZERFT0NFVXZnRkNxTEJ0REphZXNHTVZhQ0hVNmZMLVBfcnh2LThDVnFrUkxVUmphWmI2TUR6MFhzU25ia25DVDNkOEtfQkxiM3gtbDdCUGU0MnZhUHVTNERDZzRBRUxGMC1QQnBx?oc=5
 
 *🥇 Gold*
-1. Gold prices retreat as investors weigh Fed tightening outlook _(investing.com)_
-   https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815
+1. US dollar and crude oil decline, LME copper, LME zinc, LME tin, and SHFE aluminum lead losses; LME and SHFE nickel, iron ore, and New York silver post the largest declines [Overnight Market] _(Shanghai Metals Market)_
+   https://news.google.com/rss/articles/CBMi9gJBVV95cUxNY0ozWXdwbE5CS1ZUaVZXN1Bsc01hejA1Y2R0Z3c0ZUhwUkhGb25TLWtybXhKWi1SYmVjZDIyVjFnYlAwcmFBUEdMNlk3QzZkLWRsRS1kVWdWelhzU24yTUZVZHcwQVpTZ003cDNhN0xrUWpfM3ZfelphdVNlQkdIUWVRdmxKNUtabG9BcDBsUURSRVQ4VnZtbEZaUGdRcUNZV3RKN2wzZXpRR191LVlUWm1taVU2MV9UQnpJeGlzbHdGcGctdzFsV2paR0RQNGZpNDh0OFU3Ujg1WGVwVU1tR1h6UGR2dmlHYnprSVpjR3YyRVlBblhUdndLM3FhOFJSdHFKYXQ1amh1TmFacENzT0V1VEdLdmhXVElsNFFEV09iblRaWnJadzNBNlpqS3UtUTJUUFpNNUcyUVZ6dHdFdUpwUkpVNWpYUFhYeWNkWWdaaXNVMFBmZDNMRlRfbmpLNWRfY0h1UkdWWEVrSGNWMG5GZHIyQQ?oc=5
+
+2. Global X Physical Gold (ASX:GOLD): Physical Gold Fund Keeps Pace With Bullion _(Kalkine Media)_
+   https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2NyamdwYWwtTFdMTHhPRGhkaldQTDhWOWVEWmtqZ1I1dHg0c18tSHJkVFZteHJxNlNDbHk4ZjV3LXBTMl80cjQ3SHFaTGZrMTBXbnVFM0tIdzduRE03TTJqOVpJLVhsSXdmTHN4UTFKYnpFSWE2alVNU3J0Vzg5VHNOM2NZdW8tcmpMRkxaV1ZVeHVYcUFMY196ODdiem5VWDUxZG1VbHp6MVJJVjhESUtR?oc=5
+
+3. Gold price in India: Rates on December 7 _(FXStreet · +5 similar)_
+   https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0s4akdUVTlsM3p2S1VWNXBGUEhXSkpyUk5UQXBUeVBDNE8tOF9rcFIxS3IzWHowVUxtZEIxRjFrVmxCaUl4ZjNqU29xdndFQ0doa2xXRjFrQjJpRDRjbnRUb2JXam9TU0xOT3cwY082RU9NaFRLdnFkQVZuYkR0MFM0YlFZRERWZUNPd2w0S29qZ3VId3Fzd0JhNUlROU1XWXJTNlB3?oc=5
+
+4. Gold Price Forecast: US Jobs Data and Fed Rate Outlook _(www.equiti.com · +1 similar)_
+   https://news.google.com/rss/articles/CBMinwFBVV95cUxPVlN2LVAtMm50U2RIZWNaSVBaNE1odURjUEpoc096UHJ1ZWtEOGxyRFFCNFdTcXRqelpHMHFBRzFOZ21sUVhHZG9aUFVMR3hNUm0yTzR2T3hqUkFNeHRRMTU1bG0zOUxhRVljU013aE1sWUp4NFNaRy00aXlWd2o4ZjhBTHVGblVkX004RWE3aC1vaU81MVFqdWN1RWZUb1U?oc=5
+
+5. China extends gold buying streak to 25 months as bullion prices slide (GLD:NYSEARCA) _(Seeking Alpha)_
+   https://news.google.com/rss/articles/CBMiqwFBVV95cUxObkotZHNRclNRa1h4bXZXV1Y3Y1lYZVBmTFZMUlN1Q2Q2Rmw4MkQ4TEo3Qndha0diNVhLWHpqRGQtSFVPZ2dPdjVzNi1SRzVVRjNKUzQtZGU2dkRMLVdpZ1lkWFY4WVl4S0tmMTZYQUFTTWthQzhhdmFPZVBIZ2JpTnA3SHczSGEwRlZ1bk0wbG5sTDFkSEN5NHBZRWhPMDAxX1pnczlUai1BVHM?oc=5
+
+6. Gold Wavers Near $3,790 as Markets Await Federal Reserve Decision _(BigGo Finance)_
+   https://news.google.com/rss/articles/CBMidkFVX3lxTFBnSVFDdXp1RVozb0NpUDY3N2RZblVzem5yQUd3OE52bF9zMkdWM0tpY3lmVTRsMkFrWllTRWxkR3B0T2Fndm90bkhHNV9ZaFBOejMxaTZQaUJ4LUhRcVotNTFSWGtteWxiM3JOak51NV9KQWFSR3c?oc=5
 
 *🛢️ Oil & energy*
-1. Oil rises as much as $1.50 a barrel on supply concerns, tanker attacks _(investing.com)_
-   https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824
+1. Middle East Tanker Attacks Can't Stop the Slide: Brent Crude Falls Below $90, Both Benchmarks Drop Nearly 2% in a Single Session _(BigGo Finance)_
+   https://news.google.com/rss/articles/CBMidkFVX3lxTE5Xb0hKUWlEQk13Qnd1NXAzaXFlWGRjblNoQUZkcnVxVlItZnlKYXZYR01vMGRwajhIVzJWdUo3Y0hISXF0Y292QUFzZ2dCaWh2UHhEa1FqVjloNXlJbjBHVW5RYy02ZmdVa1lYUG9wd3hkUnJYUmc?oc=5
 
-2. Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide _(oilprice.com)_
-   LG Energy Solution has suspended battery production worldwide following a cyberattack, the company said today in a regulatory filing, as quoted by Reuters. The cyberattack was detected early on Sunday. Cybercriminals…
-   https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html
+2. Crude oil falls for third straight session as resilient supply outweighs attacks on shipping _(Seeking Alpha · +1 similar)_
+   https://news.google.com/rss/articles/CBMioAJBVV95cUxQZGRIVlNLSFNYWTVQVnJMS2NoYVRKVTNVZ3JubFlnU2M3UlV3T2ZOOEswY0drVUVOakh0RzNNNFpNd25XTVBTMUZPVHhBRE5EaVJoUDBVbno0WnVaR01ocU1obUV1RVBRazU4Y0cwWG9GUnB6UmE0al9mOHFISVc2UG1pWlEtdGV4ak9TOVJmbmlGNm9WZGFlbktIMVNSMkFNTVkzdW5VVC1ZX2tySjNZY19sQ194b0lHRVJnT0x1blR0RDlJdGwxLU1jWDZUV0hHdXplX2NwMklqX0NZUDVrV21nd1JSX3k0RkU1OU1DUGZGOGlYaTdQeF9aa3NtUndaaW5iZVNYYzlGcGFxRTUzVUFXOHEzT2g5NEVRMUNteFA?oc=5
 
-3. China’s Offshore Wind Power Capacity Smashes Through 50 GW Milestone _(oilprice.com)_
-   China’s installed wind power generation capacity offshore reached a total of over 50 GW, which is half of the country’s 100 GW offshore wind capacity target for 2030, Bloomberg reported today, citing data from the…
-   https://oilprice.com/Latest-Energy-News/World-News/Chinas-Offshore-Wind-Power-Capacity-Smashes-Through-50-GW-Milestone.html
+3. Dade County Schools violated open records law following Brent Cooper’s arrest, legal experts say _(Chattanooga Times Free Press)_
+   https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMllCMzdLQkNhY0VuTU9DQUlZbnFFZDNTNDQxanpISHIzQVh0ckpYY29BbDFpaU5fbGQwcVZDdzVqTU5nNFJXUVJTbWVUUXJUQ09pV1U3UmVOY2E0RDIxdnJhakxQcFdheGd1ZzVQd2dBeTdIbWVKTmU0cUlldTI3Z0lDVTJDblBaS2dmR0pkbVRXcDRYd0JmQk9wUGpKdnJkdGMzTW82Yy1Zc3ZxeXJtVVpjb2oxQTVrRkgzcVlXbjk5N0d5QXdveHZ5NUhTUEppQXRiVzB1MVdtams?oc=5
 
-4. Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets _(oilprice.com)_
-   Crude oil prices ticked slightly higher at the start of the week, after a series of losses reflecting expectations of a continued rebound in exports from the Middle East. Fresh reports of attacks on tankers in and…
-   https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html
+4. Qatar LNG Squeeze to Extend into 2029 _(oilprice.com)_
+   Qatar will need until 2029 to restore liquefied natural gas production and complete its expansion project at the North Field. The news, delivered by the country’s energy minister, suggests the global LNG crunch is not…
+   https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html
 
-5. Oil prices rise after two-day decline as Gulf tensions persist _(investing.com)_
-   https://www.investing.com/news/commodities-news/oil-prices-steady-after-twoday-decline-as-gulf-tensions-persist-5069814
+5. Global shocks, local consequences: Five takeaways from the Federal Reserve’s Energy and the Economy conference _(Kansas City Fed)_
+   https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUWxRT3ctVzFOcnlkem5OVDVyNWNZYWxxSlpldXhxUFk5MHFwZUpnWDQxWEtHZjBGN0xfNWZDdG5lSmxJNkc3ZXQ4RW5zWTlNdWkzRWpxQzZxUkJZbVVJbHJqOEl2c19OV0J1Zk03SHNoeE9CRDg1NDNOUHhNb0x6Z2RuSlg3ZDlNZGlYRlU3WUdjNUlqeWNRN1lPbGl0Q3piZUNlSEkwVmkxdUpVcU9rQS1vNVpWMVd0Z0l4dU00Q2NKektjSl9aRGdwQV9HUTg2XzUxcnJVMklfQQ?oc=5
 
-6. Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG _(oilprice.com)_
-   Imports of liquefied natural gas this year are set to decline in the two biggest importing regions as prices have often become prohibitive as a result of the war in the Middle East. The bad news for Europe: it will have…
-   https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html
+6. Iran's Araghchi: A fair and equitable plan is on the table, it is time for a decision _(FXStreet)_
+   https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU2lEU1pwZkZmV2h2MElpRTFHZGVYaEEwVk9iTndQcVJiMDRDQk9SbDZMR2FJQlRoNndyOVUyTkxHYnA1cnFoWTZWTXg4dmpnSVpYajZPZkMxUGpKbzJQc2VidVR0aVBqNnNZcmVUTFl2MVdLT04wa3ZDaDUzTUMxRW9qYW9vV0VVQXFXMnhNLUV3ZTUwM3llSFlOdC1tT0I1a0lFMFZFbFExQUdjSk1QT0dzWm5VN1hmRnItMkx1dTdLOWs?oc=5
+
+*🏛️ Politics & geopolitics*
+1. Trump: government shutdown halts funds for Ukraine, Japan, South Korea _(Crypto Briefing)_
+   https://news.google.com/rss/articles/CBMimwFBVV95cUxQLWpfZG1QMEdSWTc2Qm5DSE1TVzIxUVBVZWtUNDBXVHhocThMa19oRGlpaG1lNmNSZ1V1dlV4V2dXZ1BWWVFyb0tnbFh5V2Y3Ym41SHFFXzdrM3lwVTBILUFRc1Y0SzE2Qnl1NEZjQjBtVlVodHNDZGY0SFQyOEdxRkRkZlNkUTBLbW5tcEt1TVdDdW05VTYxT3dBNA?oc=5
+
+2. Iran to lose all oil revenue by December-end, claims US Treasury Secretary Scott Bessent _(Firstpost · +3 similar)_
+   https://news.google.com/rss/articles/CBMitwFBVV95cUxNcEhWc0xZbGJTODNWX1doSDhFZHN3Tmo0OGw2dlVIamlLZWJBZXQzZnhpaTRaSzhGRDduaU81QktPcC05TjdTNDJFaWt1R3Ric0ViSjkzTjRRMEJZdHh6OFRRSGtQYjc3ZXcyUzdfeXQ5VGxBQVRqcmdoSlR0cWNLRlZleHo3UmJha2tZYVpPcTNNdjlxeXBSeEpjSl9GVVljN2hSTGlEcXBUTXZ3bVY2TVhyT2JGYUE?oc=5
+
+3. Ireland to Pledge €3 Million for Ukraine Civil Shelters _(Wisevoter)_
+   https://news.google.com/rss/articles/CBMikAFBVV95cUxNanhGOEsxZVdaczc5WHlmd0V6OE5WYnF1MXl0dGFjZWhJU2xsRjROc19wb2llLVU1eHFPb2g0dHZVWFFuTkt5RXhlajBpSVVQSHRFeExoa0ZSY2JOZk5WOG9UbGhiMzVsNXhrcUtuWUlXeWpWWVJRdklCVDNtdGFsOEp5T1pQMllCZXBaLWI5X00?oc=5
+
+4. Ireland pledges multimillion-euro support for Ukrainian shelters _(Belfast Telegraph)_
+   https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWE5wVjQ5dkE5UHBuT1QzMEtVNVNWTExYR2U3ZFBrN0h1c09LMUFEa2N6OEtnOEVfS1NNa0lTUTBKNVhhOU1jSlhud1JqTWNLTEp2RW4yalgzVFRkLXEwcjlIbFNXT0YwZDhSTlQ2cnR4QXg5MnktU2I4Yzk0eHdEdzFTMWhzQ1JvV2I1T2NuelFIbC1qazNqRUFBMzlKNy14ZzQ2R0NqX1Jpd0poYUU1RzZocGlNRXYtNEk1dnYtLUpsZE05VEktQUxPVFhnR3hDZUVYOE1ReEY?oc=5
+
+5. Bessent: US will rid Iranian regime of its oil revenue by end of month _(The Jerusalem Post)_
+   https://news.google.com/rss/articles/CBMiakFVX3lxTE1wRG44X2xhTm4xLUNCTXg5YjRWRDNrRmNzYy1obEZrUktveWtUTEhSb1RBSzJ1VV8wbXp6cG1UYzJEbzhJblVmU1dtUUEta1lzVk1wTEVHaXl5UHBISmM1ZUtFVDVaNkpnVWc?oc=5
+
+6. Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news _(AP News · +17 similar)_
+   https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXJ3ZVdGZ2s3MG15UzJSUWt4M3h2WnBZVnZ1d2ZLeVRvWUtaVzlaR1h0OHhLTjFicXRTN2hrN3JWcWFsbHhzbjBiSFJWNmpjbVVhbDgzenpOZEhTckpMamRPMzRlYnV4RkNYdnRGUFNwZENQaHRvR3VoTU5nb3UzaFhIaFFDaGstbzRyYVpsLWFFN3owYXBkQnBXdFZhbFpsNm9KRFZfYw?oc=5
 
 _Sources: Yahoo Finance, Forex Factory, FXStreet, Investing.com, OilPrice.com, Google News. 🔴⚡ = top-tier release (rate decision, NFP, CPI, PCE). Where several outlets report the same event, the most trusted is shown. ⭐ ratings and summaries are AI-generated. Information only, not investment advice._
