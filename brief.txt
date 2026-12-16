@@ -1,115 +1,127 @@
 *FX • Gold • Oil Brief* | Daily
-Wednesday, 16 December 2026 • 10:58 AM NPT
+Wednesday, 16 December 2026 • 05:40 PM NPT
 
 *📊 Price snapshot* (vs prev. close)
-DXY: 106.02 +0.09%
-EUR/USD: 1.0745 +0.02%
-GBP/USD: 1.2818 -0.24%
-USD/JPY: 162.01 +0.15%
-AUD/USD: 0.6428 -0.40%
-NZD/USD: 0.5350 +0.02%
-USD/CAD: 1.4445 +0.13%
-USD/CHF: 0.8702 +0.42%
-EUR/JPY: 174.02 +0.14%
-GBP/JPY: 207.65 -0.09%
-AUD/JPY: 104.11 -0.27%
-NZD/JPY: 86.65 +0.16%
-Gold: 3,708.9 -0.78%
-Silver: 42.85 -0.20%
-WTI: 76.45 +0.49%
-Brent: 82.32 -1.02%
-US 10Y %: 4.839 -0.41%
+DXY: 106.32 +0.38%
+EUR/USD: 1.0707 -0.34%
+GBP/USD: 1.2758 -0.70%
+USD/JPY: 161.96 +0.12%
+AUD/USD: 0.6402 -0.80%
+NZD/USD: 0.5336 -0.25%
+USD/CAD: 1.4463 +0.25%
+USD/CHF: 0.8709 +0.50%
+EUR/JPY: 173.36 -0.24%
+GBP/JPY: 206.62 -0.58%
+AUD/JPY: 103.66 -0.71%
+NZD/JPY: 86.39 -0.14%
+Gold: 3,678.2 -1.60%
+Silver: 42.28 -1.52%
+WTI: 76.97 +1.17%
+Brent: 82.75 -0.50%
+US 10Y %: 4.839 -0.90%
 S&P 500: 6,893 -2.44%
-VIX: 25.40 +3.21%
+VIX: 24.51 -0.41%
+
+*🔥 Top-rated stories*
+⭐⭐⭐⭐ Dollar holds 21-month peak on Fed hike bets; Sterling slips on soft UK CPI _(investing.com · +2 similar)_
+   📊 GBP ↓ | USD ↑
+   https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908
 
 *🗓️ Next 24h — key events (NPT)*
-🔴⚡ Wed 12:45 PM — GBP CPI y/y (exp. 3.7%, prev. 3.6%)
-🟠 Wed 02:00 PM — EUR French Flash Manufacturing PMI (exp. 47.9, prev. 47.9)
-🟠 Wed 02:00 PM — EUR French Flash Services PMI (exp. 48.1, prev. 46.6)
-🟠 Wed 02:15 PM — EUR German Flash Manufacturing PMI (exp. 54.8, prev. 55.0)
-🟠 Wed 02:15 PM — EUR German Flash Services PMI (exp. 54.6, prev. 54.0)
-🟠 Wed 03:15 PM — GBP Flash Manufacturing PMI (exp. 52.9, prev. 52.7)
-🟠 Wed 03:15 PM — GBP Flash Services PMI (exp. 53.0, prev. 52.0)
 🔴 Wed 07:15 PM — USD Core Retail Sales m/m (exp. -0.1%, prev. 0.6%)
 🔴 Wed 07:15 PM — USD Retail Sales m/m (exp. 0.0%, prev. 0.2%)
 🔴 Thu 03:30 AM — NZD GDP q/q (exp. 0.5%, prev. 0.2%)
 🔴 Thu 06:15 AM — AUD Unemployment Rate (exp. 4.9%, prev. 4.9%)
 🔴⚡ Thu 06:15 AM — AUD Employment Change (exp. 23.0K, prev. -43.5K)
+🟠 Thu 05:00 PM — EUR EU Economic Summit
 
 *💱 FX & central banks*
-1. Bank of Japan set to take rates to 31-year high _(The Japan Times)_
-   https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRng3M0h0UGpMU01Hc3lIMko5OVN1ZGlQVE1WZmRhV3FvUGhINmxGTUQwam9vWGRmNGpqSTRCUVozYVY2WVphbllPbS1hTHFCVGdoZ2gzNU1MX1hmeUs0UFhiQ2h5QVpyTEpSSXMzaWVnMlN6UTdVbTl4M3Bfc0I1ZU8wNVJCMXZD?oc=5
+1. ⭐⭐⭐ Japanese Yen weakens further as US Dollar extends rally, US PMI in focus _(FXStreet)_
+   📊 USD/JPY ↑ | USD ↑
+   https://news.google.com/rss/articles/CBMitAFBVV95cUxOdFdGZGJhakM3dG44ODQyZHRIM3NIaC1TV0pSMUpiVjlwWnZUa0FJQ0VxdDBKUjZ1UUFvYng5UC1RcHlQYlVwLWFaeFZvNkRPLW51QUR3RF9ESVoxU21BbnNrUW5lajNPaTVwZXNDaXNNMG9ySG1uR1ZjSkxFZTVKaUxHT2VlSE1zdk00cnBTUkVQOF9KdXRSb0N5N2JTcFNuZTROcG5uQXc5TmtrTTR1YW1NMWg?oc=5
 
-2. Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks _(Reuters)_
-   https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeURPNUxiNVk5YlRyY3BjWFc1eXdCektHcERlOXZpUnhxa3piWm00VFRjcHZEd09JRXNUdkhNdUdtWXlQTk5VZWtZUmt2WlFrS2hKY3dVMTR0XzB0OVc5ZnRJaU1na2twSnVWZGg1VXNSN2RwclotQldmWEhkLWUwZUFhLUNZeGV3SHZxRm5qbDdwNy12YXhUX2d2Sy1wd2ZwSmw3eG1NMkFSOExNYlA1a1RXajZUaVlmZ3lZ?oc=5
+2. ⭐⭐⭐ Pound Sterling Price News and Forecast: Can the Bank of England halt the GBP/USD decline? _(FXStreet · +1 similar)_
+   📊 GBP/USD ↓
+   https://news.google.com/rss/articles/CBMiygFBVV95cUxQazdDNFYzSHdkODRFM3dmMmJTUHlDY0M0N0ZHZk9QaXY3bXlHQmNBT1pCTzI5YjhGWTR5WWtrSXRFakw2eVRrQ1FYXzlvX1ppd3hyQjNtMFhsY3FDS0h4UUVEOHJWLTR0Uktxa3dFaWZmajc5MTZBRHhoN1J4QlB1MEZ6Q0l6dmdJZkNGOFBZakRJQy1hSWdsaUliS0FFWWJwbjFPbldlN21RVnFnWlZyVmNUWHNIdzRaaFdza05fNGJqWENLTXlENHRn?oc=5
 
-3. Rupee Falls 11 Paise to 92.10 Against US Dollar _(Rediff MoneyWiz · +1 similar)_
-   https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGh4ZTNJZ2piS05jdHMyYXdkWmtfWTlsdW4yclJ2MUdxbmRHcmREazE5ZVk3V2F6SHVKdVk2ZDVJVXNvUnh4czA5NVVYelJNTGZkajh3dW43UjlUcXd5Ul9DMFdIbGJ6cjFPVW5Ya25TUmlhTGowSDdEM0syREZWY2ZvN1l1M0l2cFVqblhwcjlaZkljaS1JNnA0bUFueGVm0gGmAUFVX3lxTE9uMDg2c3hHVmxMSFRMc1JsSWpJOE9semg0bUNZNnZFakp1ckw1anMyVERkaGozN19aM05FUDVqMVJJQWFKVlVXbjVkOEFkTWxPVHhfWS1kTDZ5TWI2akd0bEVpOXhHRGhMMkdOYW4ybWhwX0g1ZnljdE9QTm5ial92Q2ozNW96bGxNc1NHVDdFeDFQbkhqZVJUdllGdm1RdVc1clh5QUE?oc=5
+3. ⭐⭐⭐ PREVIEW: ECB set to raise interest rate again _(Breakingthenews.net)_
+   📊 EUR ↑
+   https://news.google.com/rss/articles/CBMilAFBVV95cUxOUTczMzJKZjFPYTBySVFCVGFYSFpQWG9pSm9TcWhqYjg3aGRRQlNydTZQT0xCMF9aVDlyYzd2RXpFQkI3U2p1dW01VVVEZUUwb1BqX0VtNEZEVjZub2R0R19jWncyclBOQjU1Wm5FdmpQVUZUcm9tZmhhZWJFT0UyQTJHNlpreUtScTY3Z29LSUVmYldN?oc=5
 
-4. Lagarde’s Early Exit Clouds the ECB’s Rate Outlook _(Bloomberg)_
-   https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1RxdkdUNW5tSVp3aGNJRVRqNWJ4NHBrRUFENFA1dXp6SnVjcEpPQjRLdmtNa2tmVHhYdHJiNng5VFhZZEVHU0FxaXZDb0djcEFDZVFHTS1FeEFGS2J2OVU1U3VZUGlMOTZKYkFVYW5yLW9ISGVWOU4zZjN3VkI3RloyQnAtTU5qdnM2Sm1Gak5sYjNITWppRERZckRVMW1WU29lZXVoZw?oc=5
+4. ⭐⭐⭐ Bank of Japan's expected rate hikes to shift global liquidity, reshaping bond pricing _(Anadolu Ajansı)_
+   📊 JPY ↑
+   https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdllqRjQ1elNBZndqT21sTFpyVzJMWDRPc1hBSEpHYmNmcDNhbnhyTUdvOXBnbVRwZWh3VTlheUpYQy16U2F3T0IxWXUyZWZPWUxubEZ5LWUtc291YUZFVzluelVyNzlpUFMwQkRvNzRhM3owZklJWmk4VURWMVRILXpQaUQxQk9MUHNoVlBzWFBkcGY1UHE5ZTh2YVgwcjBtQzN2U2Z5SmJVTHRUTHZ2YlUtSzdsYW45VG5XeFZKQVpheWdQTW9TSQ?oc=5
 
-5. Malaysian ringgit inches higher against US dollar _(VnExpress International)_
-   https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUhDbEc2QzZLZ0sydFNjSWxRbmZkU0tqWFpRVVRPX1FEYlNhY3ZUVVNXM3VLQlBBRGdkanZoaHhSOTdqc0stRy1oNnNFUFRLYkJQUkJ6RjdvUFZxbXpRNXJmNktFSkhoTHBRMUNmTjF2XzhEWXpHQko4cWFHZXJVUnVpX21acE1KbGk4NlRna2F4RUJiZFVZMDBSelRmc2xNUVFURFhUV1JNVU8t?oc=5
+5. ⭐⭐ US Dollar Rally Meets Key Resistance at 106.50 _(IG)_
+   📊 USD ↔
+   https://news.google.com/rss/articles/CBMihgFBVV95cUxNX3h6M0RTMWlweFl5MXJoWjVYelM2UVRfMHVPWGtka0x4b2FnQWFNWEd6UmR3bjJNOG54RUVkdjdCdU1Oa3ZUYWZxN2t3U3U3NHVmRkxVWWR1MU40UHRhTDJ1Q3I1V3RsRFdoenFZYkYtX2pXWjZ6c3g0VlZzem1pMm9YWm9qZw?oc=5
 
-6. The £40 Billion Handcuff: Bank of England Keeps Sterling Stablecoin Cap _(Blockhead · +4 similar)_
-   https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS25IVXJnM0lWZVZjME44Mkw2Yk9OZDVGYkowZVh2a09QdV9NUkN6V0wtSnhIZ3VnWkJjVno2UU5JU2RKdnhhQ0FtMWk0SXFQZndiRFc1Wm9KM2ZfNEVHZHhNRmxmTF9JMmRHdXFqd0I2OVdIX1ZWLUlmOW8tb3FKYTI4eDVkSXBsRlF0QUpnclBwdjBrSDBxOFF6LWFHQnpPeFJsV2ljbEVFZw?oc=5
+6. ⭐⭐ US Dollar: Seen staying strong through Q1 2027 - Societe Generale _(FXStreet)_
+   📊 USD ↑
+   https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUHVqaThPLTFaOHZKVGk1T195NkFzTUgzNGNwcFV3SjctVnktQ0d6TVdraHpaNUhxSnR1RFFCd2lPS1hFaFFSWUxoeVc4Rkttb19qNHpIYmZiaTAwU2VGZDJkN0dkTUFZaUZISVZOUE5UN3lvVEdxMXV5ZTcxeFNGWjBJSTVGMmNlcm1WajRDRjh4eWhpWXRsWWI4QlRSdkhXQ1VxMWVJUmk?oc=5
 
 *🥇 Gold*
-1. Gold Prices Rise As Bargain Hunting And A Weaker Dollar Support Bullion Recovery By Kedia Advisory _(Investing.com India)_
-   https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLTg1ekgwQ2t2VEotQm03SExRUjFFUXdWX0p3RE9haHZ2Y1UyRWZwX3ItUkhpc3FseTh2NzZyWlo4UWJ2c3ByUDRfWGdWaEN0QlRrZWttUmlDYTZrQXdicUtVaXZPVEVhWUNWbXlpdlVZbEJCS01kYTZWTVlvRHdWQTFPWHY2OURYREthQmlxaVFvcXI0YmY4VkFzUUU3dFAyWFJsMzhqc0JsMHkwYlVsNmNMZm5aaWItME43Z19IMTh4NW1lbWlqaTRMeGE4U1RQ?oc=5
+1. ⭐⭐⭐ Gold falls on firm dollar as sticky inflation keeps interest rates in focus _(Reuters · +11 similar)_
+   📊 Gold ↓ | USD ↑
+   https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 
-2. Gold, Silver Lose Shine: Yellow Metal Prices Fall By Rs 1,100; White Metal Rates Slump By Rs 3,200 _(NDTV Profit)_
-   https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc2JyMlNYTEVscE0yMDJsRDByRHZrN18xVmdrai1XZ21maWxjdkJGSUtUSUZHaktKQ18zaHozZlY3dWR3UDVWYkxOMENRVFY5SXk1NUM3bzI5WGhhTG80dzFoRS1kUE5TTTFmOFhEcm5pS3praGU2X0VmV2NjZ05GWkxVdEZfM0NWY2FCMjNubVR4SmpfTU5TX3pxQUdwbzRydlpMRm1LSDF1OWFETXZIRkZmNDhmUHM3b2RGUm9Dem9sVEFyd2ZCenl6Y29CcDJTcVZwbFpB0gHeAUFVX3lxTFBTYWF1OWt5anVCa21mMTlIenMxNllrUWkxMEl2T0I5bDJKOEZDeXVrckN2RWVQTUxtTlBJRXBfTDJQQ2IyMmlfekNTZ0dkRFFJM3pSOFhrelNpV01LZG84Mnc2NUZsNDR6ZkpEd194dmdobzBUcnZoQnZqOTBfRE1rZmFFN2Z4aUFpaWJHN3d3OUYzdW9EQk8wMEVpX19zbm9kZnN4WUFuVjlfNGtpNWRrRUpxYXlrc1dfaHVWSHJlS3F6Yk9KSzNvTDdYUnhaUWQ2ajRFV1lWVkwxYzdTZw?oc=5
+2. ⭐⭐ XAU/USD price outlook: Gold Spot/US Dollar tests 100% Arc, awaiting directional confirmation _(FXStreet)_
+   📊 Gold ↔
+   https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNWdFRVM1MnlSY0x1Nl80WmktWkc0bDVOQ2E0YXpLeHB0WkhFLVg3bnZUbTkxekdhX1RKM2EwSENiU2pWeHZXa3hKWGFCZHlIdk9NYVRGTWJwclpFRVJpS3FUQlplbk8tbTdRQ3hMM3YtdG81SmhfS3NUU2drazVPejVXaFVVODJIVUt5dWxLbTNObHpkdjFpd3JDZFVSZW5ZQlRzS1c0U004MFpZSTRSZ1hEZlh0RmQtR1RMNkNUUGdvZXg4dGxoY21aNkdMVkdKcnc?oc=5
 
-3. Gold price in India: Rates on December 16 _(FXStreet · +6 similar)_
-   https://news.google.com/rss/articles/CBMipgFBVV95cUxOZDVMWWpocmpFVHRnZGJZTGsyMF82dmtleGI0RW11V19MTkdFSDBpdmk5V0xFanpkbUh0cmJ3MkxLSi1pcUJ6blc0ZnhlS0tXdS13aS1xNTV1amNkX1BRU1RuZ3RDQ1JjRGFNR0hWU1lMdDA5YUxjNDRQZVkxNF9oMmZvQ1kyVERoanlxYmtUb01SRDBoaWRWQUlVMS1FSXhUSTVMX1hn?oc=5
+3. ⭐⭐ Will gold price hold above $3,615 support as oversold readings limit further downside? _(Traders Union)_
+   📊 Gold ↔
+   https://news.google.com/rss/articles/CBMikgFBVV95cUxPdW5YbUNwSTVFaktyZHRKTk5uaUJkTzhwQVlDVENJa0JkYjFkM2VEbHNMU3NHVnZlTk1hMnRuWnA4dVExVVdjLTZDdGZobFN6NnlSak1vM2tyeURXUFpLcTN1N1hER2hjNWY3R2NLV0tNbURmUWJTeGRyZGNwR1JBRkVQLUVrTWFIYlNpb25yWFdtQQ?oc=5
 
-4. Gold (XAU/USD) Price Forecast: Bearish Wedge Breakdown Puts Recovery at Risk _(FXEmpire)_
-   https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM0NFc01ud0t5LVFza19ZUFQ0d1BXWHJqM1hZd05fV1VTZXo4cmFRdnVvZ05LYmlUNVZmWENLTDgwa09FQTdzSE1Td1Z6QWljNkVCSUMzWkRNYmdrOV94Z2w3OWo4RkZaaUFOYTlmWkt0LTUtVFhiOGlCb0U0TVF5RnVoZ0F0a2doSGdSaGhzTWw3elpHNkZ1d1Q5dEhDVW92REpJLTVtNm5DdU1qNld5UG51VTVRMDdnWXpweW1LN085dw?oc=5
+4. ⭐⭐ What Followed When Gold Ignored US Dollar’s New Highs _(Investing.com)_
+   📊 Gold ↔
+   https://news.google.com/rss/articles/CBMingFBVV95cUxQbWxPMHdvc3JrSHBiNXFJMTRxNkIwV2FZVnRFSjdkN3NQSFNtVnh1X09zVWdQbnZMdnlrclQ2WmdLbV9CZXdhb2pBQldNWnZOWjBRVUhGQUlBZ3hmUUtTaC1TLTZFV3RjLWJ4TjBoX3RWejctMXdHZ3RzR0RnbUhYSmluY3JyWjFIUzJlZDRFOTVYSlZlaUkwdW5sTGh5dw?oc=5
 
-5. Gold Price Forecast: Godman Sachs, UBS Predict XAU Surge in 2027, Silver at $90 as Buyers Await a Turn _(FXLeaders)_
-   https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ2VTa0VhMEZnT1c2R3U2N2w5V1I1Wjk3d2stai1RSjNqMXIyVElKU2RUN19GMEU5ZWNJLWMybXNCc1djcEFFWHZLQllweHQxUEFWMGJqZEJoS3o2MDg4Sm9kS0hGWEVXak0yeUkwcS1uLVN4LW1UUjhpMWluaWRuMTU4RmJWWmpWdkpfd3JqUDdncHlkS09NcWlYSmxUUUZaX0FiSkJHSFR5YkQ4SVN4N2lfcVVlVVhSbDlaSmFlSk9zeURPMDVvUTVqbDZRTE92Mzg2TUpiVTU?oc=5
+5. ⭐⭐ Are precious metals poised for another rally? BTIG points to two key signals _(investing.com)_
+   📊 Gold ↔
+   https://www.investing.com/news/commodities-news/are-precious-metals-poised-for-another-rally-btig-points-to-two-key-signals-5089138
 
-6. Gold prices slip as dollar strengthens on Fed hike expectations _(investing.com · +2 similar)_
-   https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837
+6. ⭐⭐ Gold Price Forecast: XAU/USD Capped at $3,845 as Fund Managers Call Gold Cheap _(FXLeaders)_
+   📊 Gold ↔
+   https://news.google.com/rss/articles/CBMiugFBVV95cUxOT0hidlFjbTNwV1pSanZCLThIX05FSzhEWkw5R0ZCODF1VlNscEI2c1V5cmxNdTRiQmIwT1JNQTVSQi1RamRaZFdtZVZ6Q2prb0lxbDN5amc5TzhpNFctZ3ZmdjdpaVZmVTZEbmJRblRpX2hXTWZXaVhydVNqR2ttNVRtdHBjd1h3czlnaXBsMHlCbUstVGN5aGwtbW95TkZvbm1CVnQxQVVnQ0FrcHd0TkxCVEdlQmF1SlE?oc=5
 
 *🛢️ Oil & energy*
-1. Oil rebounds on US inventory draw, shipping tensions _(investing.com)_
-   https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737
+1. ⭐⭐⭐ Crude oil remains under pressure as stock market rout weighs on demand outlook _(investingLive)_
+   📊 Oil ↓
+   https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaXJweU9yd3BUdGk5elVDUE5CTHZGTVVoQWhnZE9Kb0luS29pUmc3VVkxZWRZYWRXVmQ4V2t0STR6Q0J6QWxmNFNWOTVZX3lVeXFYdWVjbGwwcV9Ia2xaVHluQ21aa2ota285blN6OTAwSkE0LTZsSEJwZE9Pd0lUb19NZmNvM3JfR3RDZm9lYTFhTFNlM2swZzZTTDVTOHRKV2h6YTVRUms3MVByRkRrdjZTTzNnZGJj?oc=5
 
-2. Brent rebounds to $83.58 after surprise US inventory draw _(Goa Chronicle)_
-   https://news.google.com/rss/articles/CBMiigFBVV95cUxPMEdsYklCYlFfYkM1OGZ4c2pZR1VaaFEyTFpaRDBjcFAzRVF5ZVlEczh5T2VsTGtKLUI4eWxtbEpETm5ITHRMZXBVTEVPNk1YUFA3bllpQTA2MzF2SzY0OThqWkVQam85RGo0VVNRMnZaeVpsY1JUNk0wdnozRjVKMzlsdUh0QmZSclE?oc=5
+2. ⭐⭐⭐ Oil holds near 4-month lows amid recovery in Persian Gulf supply flows _(investing.com · +2 similar)_
+   📊 Oil ↓
+   https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-amid-supply-glut-concerns-us-inventory-in-focus-5088736
 
-3. WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers cut prices _(FXStreet)_
-   https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHdBa1hyemdZS0gtMGQtTElmRl83WUFGdXUzYk1uR1owaU1mUnY2SzZWbDk3TjlUaVBrWFJITTZZZDJCVHNkdEE4LXRQTmZ0ZU9RVVRjalI0V3FYZmQxaUF3SHptWHlQU0hicGxqT0ZqUjlYQlNhVFZ4dkg2LVRjTGFxV09KWTl2X2dhQXd0MVM0TEthUmRRZVgxVzlteXlybEZLTWJPTHNkTS0ybG9aaWVRWElQUmlLalRIUW9QVFo?oc=5
+3. ⭐⭐⭐ Brent and WTI Edge Higher Following US Inventory Draw as Oversupply Expectations Limit Gains _(Yahoo Finance UK)_
+   📊 Oil ↑
+   https://news.google.com/rss/articles/CBMihwFBVV95cUxNMmZGMHZoQTJJRFVwMjJacWwxNmhBdFhTcjVBaGhzdFV4QUl1cDduWmxwTm82X1E5Tk9obmwtVC12bjlVRFNaWkQyV2t1QkcwV2QzbVVhWUQzNW1VUWM3WnV0dzFtbDI0cDM2Z1JEU29EUkJoVG1UQnBsSi1iMDRrbUlTOHZ2czQ?oc=5
 
-4. 'Saw it coming': Montana State players react to Brent Vigen's upcoming departure _(MontanaSports.com · +1 similar)_
-   https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzV3WmZkSUIxbnF2ZXY1aEx1em92b29SNGhKOHkybm9PQTFsaW9DLTdvdFIyNl9HREpmbUxvNnFtVmZjbXljTU5OLTBxUEhwMldXcGNyX2NKT1RKM1g4SV9BeEwwb2VYOXpxQk5PUEhkWWpYTXJ5RkpXdVZUX3N6ZDk5UWxISl85Vk5LR2pURHRYLVk3a0RxZUFDUE9tVlR3MXMxR1BfWTdFZ1J6WF9HZ3JKS3BCYVZSYkMzZjNmSjdQZkdGdGhER3FuSHdTWnR4UEE?oc=5
+4. ⭐⭐⭐ India's November crude oil imports fall to lowest since August _(Reuters · +2 similar)_
+   📊 Oil ↓
+   https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5
 
-5. Brent Crude Oil Price Records Cautious Gains – Analysis –16-12-2026 _(Economies.com · +3 similar)_
-   https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc1piTHNQenlhSGtGN1l4UmVvOWw1NTN4NW0xX0ZEM2xJQS1XOGFNTU0wRC11cjhmQ1FHekx5WU1XYS0xSEFNTFN4VktKRjg3WTdDNFIzT2U4MzhxamFDSzJYUlBmajVEaXNDb2N4OW90S2R6aWRJUzMzd1BTY2dTWUE5MTZlRUUyeXpnTlFFRERuS0FIRTN5TWg5czNFTFVrQlVvT1AwN3ZZSFY4eVFvcWFOdTQtTEp4aS1IbWd5QW9wT1FQOWNSektKUEUxYUlXT3RNV0dXeU9LRWhtemZ4cQ?oc=5
+5. ⭐⭐ Asian Coal Prices Hit Three-Year High as China’s Cold Snap Boosts Demand _(oilprice.com)_
+   📊 Oil ↔
+   Higher Chinese coal demand amid a cold snap has pushed Asia’s benchmark coal prices this week to the highest level in more than three years. Newcastle coal futures, the Asian regional benchmark, broke above $160 per…
+   https://oilprice.com/Latest-Energy-News/World-News/Asian-Coal-Prices-Hit-Three-Year-High-as-Chinas-Cold-Snap-Boosts-Demand.html
 
-6. Brent Oil Drops Below $85.30 Support _(Action Forex)_
-   https://news.google.com/rss/articles/CBMipgFBVV95cUxOOG43LTJZVktIWi1FWDlQVjV0Tk54OEJwcE1NeWNvaENhRmdfMnpWdWVIandSTlhZRzd1Z3VCSGJpOG91UlB4cVhDYk9OMWg1XzZ5MVg0NWhBaWluemFrUzRROEMxQlJyajBiN2p1dHRXUVo4XzdIbEdoSkhCbnpNTUZLblhaai1YLU51SV9QcExXOWVpb1BGcEVfWUNrcWVoXzhXOGFR?oc=5
+6. ⭐⭐ Oil Prices Found A Floor, But Oversupply Still Looms _(Finimize)_
+   📊 Oil ↔
+   https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmdUc1dBaGlQak9iNS16a2xfR2l4YVF4VURKc0M0Qk5OeEtRMGtTX01BWW1VaHpQS1VnUjNVQU9JLW1mdEd3RGRidThEa0c1Mnp2b3N6NGJUbFhOWHRuYXZVOTFDS2ZKNVNSY3RfUmNkd1pJd0tZM1VIOHp2X3NqbTBXZktFQ00?oc=5
 
 *🏛️ Politics & geopolitics*
-1. Middle East latest: Drone hits oil tanker in Iraqi waters _(www.thenationalnews.com)_
-   https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5
+1. ⭐⭐⭐ Belgium's Budget Crisis After the 12 December 2026 Government Collapse: Belgian Bond Spreads and the Euro _(Admirals)_
+   📊 EUR ↓
+   https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEFhVUhLNWlSNnhSTlV1ME03NDVYeUtvcWtXekF3WFFaWnpMdmQ2aHd2aWhqelVvU2txNkpuZXQ2UkdQLXJuZUNCcHRpM2VEME5BMWpTeVl0RTBYdy16UU9NcUtEdVlsMUVhRjRPdUxiTmY4ZmJDT3hfZjFUX1gzdVNiLXpYMEt4WXc?oc=5
 
-2. Oil Prices Fall 2% as Demand Concerns Offset Middle East Tensions | _(Business Post Nigeria)_
-   https://news.google.com/rss/articles/CBMingFBVV95cUxNazN3QUUtaFRYOWUydkNvYzlHUUd3Z0YzSkF2S3RoVDFsLVljZDZQaDVpUUVMXzVmaW9rcldNWE44XzRLbDNxRjFsRS1GcmVqWVlrXzEzN0ZMaUtyQWUwRlRqelVNOEhsQTlFd0hvOUtwUG1YelpTMjJyV3lKZm1LRXVWYmE4M0NzWFhsXzdZNm5maTJtdHE1bTg3eUFaUQ?oc=5
+2. ⭐⭐⭐ Frontrunner Le Pen faces high-stakes legal gamble ahead of French presidential vote _(Euronews)_
+   📊 EUR ↓
+   https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGRFekZ2dkYtLWJHbWFndDZOSUdGZklZOENvZjdBanpWZHgxcWJZTk9kQnhpNEpadkN0U1liWDl5M3JxN1VTck92UlgzNlZQdEE2OVF3bUpkeW5Cb3RHd1BjdlNkejBYZGMzbGRYQjdkUm4wRG9kZ3I0ZHNtY1NpYldiTGdTb091Rk9kbktvTndFd29jQW82N1FaTGU0eEpNcHdkWUZNeXBZSVZ4TTVJWWc3emViRkZnQ2xN?oc=5
 
-3. Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient _(Bloomberg · +1 similar)_
-   https://news.google.com/rss/articles/CBMingFBVV95cUxQUEhRSC1RZDI4a3lkSVNPa0JOZXRSdTIyZ0N0bjIyNXFTb1UzNU5PdmNPMmRGdmpycGxibDlObWs4SDlHYWR0WU1iblFKNldlWHJlYlVwYnl2OVBBU0lUaHVqSGVFMUlEMmdlYUhjbEYzYU5FVGRlQnJxRUNoUjZRWldFNFhMckhfcUEzcFpUYm1UTXhvRHdwWS1vSG1Ndw?oc=5
-
-4. Indian Rupee: Bucks US Dollar strength on trade deal and inflows - MUFG _(FXStreet · +5 similar)_
-   https://news.google.com/rss/articles/CBMisAFBVV95cUxQMzQ2ejFIbXVRZTF1aHNkcUV3Q2hRbGExZjA2azFBS1NuUDVybkstLTRjLXlLQlg2WDVnVm5BY3FXUVM1TWlkX1dHLVdReUtKNnZvdGxvT1VQb0JqTzVPQVhtblNMM1phdEkxVXR4NEtRM0Y0ZEs2cEhyRzVaT1JEX1A0OHJrQ2g4R2h2US1JM0ZOVkUyRndFQnRJckNQRG9jRlkwaGg3QWlwWjloZlczMQ?oc=5
-
-5. Iran’s Tabriz Petrochemical’ second HDPE unit reaches 80% completion _(IranOilGas)_
-   https://news.google.com/rss/articles/CBMi3wFBVV95cUxPblJnTmUyZkF1N2d4cEx5N3NQR0xTR3QtaUgyT3BLRWtoYzk5a1JLQjd6a2JqT0NrSF9YQkVnZWR6dEcwdkR6cGFWd2FkODVDRk43VV9SSjlCSWZNSUpnYUE3SUwxVHhkN1VJYUtKblM0QV9oVDVuUTZ4VjM1RlRCbTZVQmRUbU9odnFEN0xhSEsteVNnemNza0hzdU5lLVYxTEp4bmIxX2tmeUpvbmh0UjZWMzZ0b0M0Z0I2RG9VV1k1cjVYNWkzbTY5eEF5QmtaVXRtN1JmeDV6dWJjVHlj?oc=5
-
-6. US confirms it has renewed $20 billion currency swap lifeline for Argentina as debt default fears mount _(Yahoo · +1 similar)_
-   https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmFIVHgxMVVGTGVyRGFlTllPMmYxX0gyR3ZJREpndDNFTzRKaHA4X3hCZFljSnVTSVVVbWpXSU9BanVWemNVVmk1d0Y5ejVPNWtlbkNzZS00YmJKZUdockJQVXU3Sm9lQU5HMEE2SWY0UzhHbFVBVTlKOHlWeEUwNERrZw?oc=5
+3. ⭐⭐⭐ US Treasury has held talks with at least five companies, including major Middle East oil producers, on potential purchases of sanctioned tankers to help boost crude flows through the Strait of Hormuz, Bloomberg reports _(Newsquawk)_
+   📊 Oil ↓
+   https://news.google.com/rss/articles/CBMivgFBVV95cUxPNVUwRGpoYjh4M2ZHc2htb0E5U1YtaDRCS042WU9EZll4MmlZYnIwV0lGRV9vXzEyVVR3cUt0cFlxVGNNRld2TlhkOWdYczBDWGd6WnE5bjNWaWtWV0UxUFY0bWZKWUVZeXc4aWZaUFpQcGxPUVVkZzFWSFRURFlaMmVUT0F6bU1PRkJxOXVIb3RPSmRieUNUblhhMnpSU3BHemVuN2ZPSHR5dGxwclE1N0J6MW5nX2t5OUFqM0tR?oc=5
 
 _Sources: Yahoo Finance, Forex Factory, FXStreet, Investing.com, OilPrice.com, Google News. 🔴⚡ = top-tier release (rate decision, NFP, CPI, PCE). Where several outlets report the same event, the most trusted is shown. ⭐ ratings and summaries are AI-generated. Information only, not investment advice._
