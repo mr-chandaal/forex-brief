@@ -1,104 +1,187 @@
-*FX • Gold • Oil Brief* | Daily
-Friday, 25 December 2026 • 11:40 PM NPT
+*FX • Gold • Oil Brief* | WEEKLY EDITION — review & week ahead
+Sunday, 27 December 2026 • 06:59 PM NPT
 
-*📊 Price snapshot* (vs prev. close)
-DXY: 106.06 -0.29%
-EUR/USD: 1.0716 +0.39%
-GBP/USD: 1.2792 +0.33%
-USD/JPY: 161.80 -0.01%
-AUD/USD: 0.6526 +0.35%
-NZD/USD: 0.5399 +0.41%
-USD/CAD: 1.4341 -0.18%
-USD/CHF: 0.8611 -0.50%
-EUR/JPY: 172.80 +0.07%
-GBP/JPY: 207.16 +0.43%
-AUD/JPY: 105.61 +0.39%
-NZD/JPY: 86.63 -0.39%
-Gold: 3,646.7 +0.78%
-Silver: 42.75 +3.12%
-WTI: 80.93 -0.44%
-Brent: 88.22 -2.68%
-US 10Y %: 5.028 +0.00%
-S&P 500: 7,431 +0.71%
-VIX: 14.82 -5.48%
+*📊 Week in review — prices* (weekly change)
+DXY: 106.12 +0.07% (wk range 105.81–106.48)
+EUR/USD: 1.0704 +0.30% (wk range 1.0665–1.0720)
+GBP/USD: 1.2796 +0.03% (wk range 1.2732–1.2823)
+USD/JPY: 161.80 -0.21% (wk range 161.38–162.02)
+AUD/USD: 0.6526 +1.24% (wk range 0.6478–0.6536)
+NZD/USD: 0.5399 +0.97% (wk range 0.5355–0.5403)
+USD/CAD: 1.4341 -0.67% (wk range 1.4311–1.4404)
+USD/CHF: 0.8625 -1.16% (wk range 0.8611–0.8693)
+EUR/JPY: 172.80 -0.13% (wk range 172.45–173.48)
+GBP/JPY: 207.22 +0.16% (wk range 205.90–207.55)
+AUD/JPY: 105.61 +1.90% (wk range 104.53–105.78)
+NZD/JPY: 87.38 +1.40% (wk range 86.43–87.43)
+Gold: 3,651.5 -2.23% (wk range 3,581.6–3,731.8)
+Silver: 42.81 -1.18% (wk range 40.76–43.06)
+WTI: 80.63 -1.08% (wk range 80.24–85.08)
+Brent: 87.94 -1.92% (wk range 87.41–94.20)
+US 10Y %: 5.028 +1.15% (wk range 4.975–5.042)
+S&P 500: 7,431 +3.26% (wk range 7,181–7,437)
+VIX: 14.82 -27.28% (wk range 14.69–21.19)
 
-*🗓️ Next 24h — key events (NPT)*
-No high/medium-impact releases scheduled.
+*🗓️ Coming week — high & medium-impact events (NPT)*
+_Thursday 31 Dec_
+🔴⚡ 12:45 AM — USD FOMC Meeting Minutes
 
-*💱 FX & central banks*
-1. Kenyan Shilling Strengthens Despite 1.25 Billion US Dollar Decline in Forex Reserves _(Birr Metrics)_
-   https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGxjQzR1OFp3VFVtVXlYaXQ1aTlpcDZsWGtmUkRpallTcG9UTXZBcWo2VERqaEMwMkNwVmZKekxMbS13VkJKR0FuQzRnMWpQLWNTVEVDRkxzbmtyQTBseVk4WVg4STV0RW54MTZ4TWtvQU9fUG5vandPM1NJbFlfTkhGWTV2OEJRX19henJHVWV0Y1IxUlJzTThZVWtqUThiLWhLRU9uNThsOHUxZ0E?oc=5
+*💱 FX & central banks — this week*
+1. Sun · USD/JPY Forecast: Will Yen Weakness Extend Into 2027? _(Forex.com)_
+   https://news.google.com/rss/articles/CBMinwFBVV95cUxPUnVqN2NxWFloUHJHN2FSQm1CRXZsSWFCd3o3eXdhMWEyc2lleklnM2p0QkRJT1pEWlNaZVdtTHlOelhoWVRuTzUzdFF3Tjl4YlJNenkyT2V6aHhKa3U0azFxVHYxOGFBSUhxSkJyLXVlclRLdm84SUVhbHZmbHBtdXdabW90NFJCMWpvdjhBeE8xc0lEQWR2QTlOel93eHM?oc=5
 
-2. China's central bank to keep 'moderately loose' policy _(Forex Factory)_
-   https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0JxOS0zZjhodmt2UElUU3d3aTl4T2RfRTV2RXJINjZ1cDdabHVUX0pyNk53cE1pNVpKaThWckJQajZrZmlwVDBzMVRJVFRpMzBzTjdSdEJFSGtGWFJoVEd5MlBEWFlTb1BOSmtnT0ZNLWItNmNuOG0wc29UMzRMelVjN3E5bjI2VVNtUmpuSlYtY3htdDRHYtIBngFBVV95cUxPQkstZEtJaEI0LVd0ZHV1SHgySlRWQmQ2T2lZWkpBSTVJSzZELUh2TDdRclpqQ2JGdGJXT2pLUnR2NEpxOXNKbWltWl85TzBMbDdfRTVVWUlOeENQcU9ramJXWjdwS0hGcUgzcHl0Sk43dWcxd2RVUkRXRTY1WXptTmZCZ2Vwa2M3TkxCd3JySGxLXzlfWXJrTmZnWEptUQ?oc=5
+2. Sun · Federal Reserve takes its fight against inflation into 2027 _(Hürriyet Daily News)_
+   https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzMxemI4b2k1MGRibG55OTFvMUdHVmwzQVF6WUFIMFhmYUFULXNZWGNyYTE4VXZDQ3FrNnJ5cF9wUWo1TktqOTZubWR0RXozSFhuVTlURVlTbWN5UFhpd0hrdmY0RnpWdy1vbU1PVWYzOTdPcG1lZzc1emtXbGNpWmRuSGwwdTk4QVNLbXVfXzNZR2t4MVFRaUw3YkJlRGZwd0E?oc=5
 
-3. CBK reveals Kenya shilling’s latest performance against the US dollar _(People Daily)_
-   https://news.google.com/rss/articles/CBMiowFBVV95cUxQeDhvTmV6WTVaQ3ZjRjhBTnM5Tm1SV2JSbGtLNWVDelBoZ2N0RXFpQkk2b1BOc3ZHUVJfX2Q1NXFPZktMNkt2Q0QwdmNjN1RsRG1BOE5xSnc0V1hjMGV0ZEJoRF96X0E0QzhmNUxFd1M2N25ZbGVVc3RoRmFFUF9tWjJmcEVLbWNCZkh5Q2Jyd1pqbVFweFlWbDZ0dTJyQTNEdnlZ?oc=5
+3. Sun · New ECB president faces ‘baptism of fire’ over public debt and inflation _(Financial Times)_
+   https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUpLdnJCbm5kWEJpWnJzTGkzcHR5eERZclVhYndhc2NNSmxzOVRqYnFyQ2IzYnFVcHN1RlA1MzRteVR4SUcyZlpUd3BaMVZDWnlrRl95X1NTTUJYSjREbGVxU0lPZThoeVFWSnYyRGV0UFIwdGR5eHlJbjkyUkJMU29VVzY?oc=5
 
-4. India’s FOREX reserves decline by $1.1bn last week _(News On AIR)_
-   https://news.google.com/rss/articles/CBMif0FVX3lxTE1TQ09kWERQQndxNlJvNVZJMGo5c3kxYldtaTVXdXNRRno3UG5UTWlfbG9DQ1FGMlFmYS1OM1JZOHZWV3ZwVWJlTnpzRFFXQ182ejNkVG5VcGR5ZTJtQmJUZURERXVHblZCdUtSVGZ2X1NTQVNfOVhaV0tpc2g5VDQ?oc=5
+4. Sun · Bank of Japan Advances Dual-Track Digital Money Push, Testing On-Chain Wholesale Settlement… _(Medium)_
+   https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVTExcW5DR3Y3Tm1yNTNpWHlTWjR4d2ljM1cwWHRJWGFVOWNabzZxUzJvWEtWRXBEUHRyMlg3RlRyVVk5Z1NwNi1wbXNqa1ROcHk2bTN3SzdxN3RKZ1JDMjBqN2hqSEF6el9OVXFjUXhQcFJMOUFQWXBFWVdLelJJLW9jYnpvRDJfMTE2UUF2RXdmUG1RTUh1andQRlphcFp5dWtRbW04dkxrMGhCOEI2M3JMUGwtTElQdHRPOE1lUkxOY2pIMnNGb3pRMVJSdXRWaWc?oc=5
 
-5. Sensex, Nifty Close Higher as Investors Await US Federal Reserve Decision _(INDIA New England News)_
-   https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTAyUmhBWF9sckdHRDhaSF9iSHRfWDE2czNFSC1VVWxWdFJRdE41NEQ5ZTZfMy1pSkpFbGdENjh2LWtHbElwbW5QUjYyVHQwQmd6UnlpWlh1QTdrdEhDVEN4TVBVWUpNaVRFenlKYV9mMHBsbm1jZE1WaUVicWxuNWVoT2V6NGJBSHBkSDdoTDJlS0g3Z3hJYzFQdmdBdC03T2Uw?oc=5
+5. Sun · APTOPIX Federal Reserve Warsh _(Columbia Missourian)_
+   https://news.google.com/rss/articles/CBMiygFBVV95cUxNN2ZZalNhQVlxR3A4azM1ZVV3T3FLT3FsTE5xSlc5X2VnV0c4UEJucF9zZ3FEajRmZzgwdEFYdFpYcnlTaDYwbkJCbUdmLWFaUkNJYXJRUDRONkIxdUUyb01idHVnQllhbG1kc1owYjY2QU5tVXB2T0lfUjc3QUZHaUw2Q09OLXR4ZEhMQW5NNi1HaTF6bG42VWJGZWp1c2VOTXptYUNYNUQtMWM3Z09oaHVTUGVSdFZBdElPRW82V2tKbGVRSEFDQzNn?oc=5
 
-6. EUR/USD forecast: ECB set to keep door open to further hikes in 2027 _(www.stonex.com)_
-   https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjlzeGlaWE1mNXJUTjk2QUtxYU1QOEY0a1NsQm5fWGFlVTZkUHlyX0ZSMWx5ZWRueUNTcU1UMWVCdlBoTnRXUnExbHRneTlvLUNxLVNULWdKalM5Z3U2SFAyVUVaSE0tcTA0RzdraFNnWk1wT1NqaHkzOUpMR1NHSGNmaTJPQWItbmxfM0oxMFl0OExCc3RIVF94YjczeGREV3h5NDJZMGxpS1NXVUUxZHA1bXVRUQ?oc=5
+6. Sun · EUR/USD Analysis: Is the Dollar Back in Control? _(Forex.com)_
+   https://news.google.com/rss/articles/CBMimAFBVV95cUxNNnpCeF9WRGRnWURjX0NmSEFYa1ZsRFdwdFo5aVR6SmxtNDNPdHQtaHpSc0FjVmlvcUxvNkpoSUNHMzFVQjdqWnFybXFCaEd5b2ZRSFM1M3Jaa2VKYzhSSERRUlRlcVdhNUR0NlRoZ3hnR0RHNGwwVVhnTF9rUk5odVNMY0NnWDI4LXFxUzM5RnRLbDd5TXY3ag?oc=5
 
-*🥇 Gold*
-1. Gold Price Forecast 2027: More Downside Risk Before the Next Rally _(FXEmpire)_
+7. Sun · How US Dollar Payments are Recorded by Business Accounting Software _(The News-Star)_
+   https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ1NVV1JBUnZUTmN5T3N1ZkNJVFpSRFNzSXRxaFRXMUY2a1lsLV9WM2ZhbWtHSmRiT3VUVXl3RkVwOFQ1RWRmazBwMFlXME81VFNjWkRoSDEzX2JxQ090cXB1V1dUWkV0TG1ySnhaWWdaUnVqaDhzd2VPTUk2UlpkVGJNUFJtUHJrS2FvOEtkdGlGdzZzdmlVU3JwYjZFdUNxN1dQbi1VMjZFbXd0ZlV1OUVtZG9zVGZnTmQxUjV3cjdOamNuelRlb19HejU1bk9oU2dUaGt6Vm5nWmRzclZJZUZBRl9xWVJG?oc=5
+
+8. Sun · 'No idea how they are funding that': ECB chief Richard Gould raises doubt on PSL's heavy spending, calls model unsustainable _(Yahoo Sports · +1 similar)_
+   https://news.google.com/rss/articles/CBMiigFBVV95cUxObG5oY0dGYUNnWXpMUE5DenJwaFM0eWtDYjR2d2kxZlg4ZU51cW13a2c3ZWROUWJmdHpLOEdqc2NOQ19UYUNORHQ2X0lISGJuVnluTTlNUnJPZFA3b0dlbmNXUXB6S1cyZnpLVkpDUUZOY1Z4QlREc0ZNMlFjTHVzb3hsV000NTlPWVE?oc=5
+
+9. Tue · Dollar on Track for Best Year Since 2015 _(WSJ · +1 similar)_
+   https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5
+
+10. Sat · Commissioner Gramling looks to take on greater role at regional body _(ECB Publishing, Inc.)_
+   https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmpiS05nZFRnaTBad3dKTjBBejVjM1R4dkIzRVBkM0l0MU5UbVhEZUg5bjdXOUZaU3FJZU03UFR3VE9OeUI2eWdLOG5nRzlHNV9xQTRBa1gxNFZaRzhBb3VHbmdOcHN4dUJvckZNS25OYlRyd19ialQ0b0t1ODBNcHIyeFpibGRWd3JpU3JOUndoSVdRUlBSVWh0RQ?oc=5
+
+*🥇 Gold — this week*
+1. Sun · Gold price forecast 2027: A 32% rally would still leave gold below its record _(investingLive)_
+   https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGNtQ1BiSGlJUmwtOFh2TU94ckFaR3RnS2QzbGdPVmQzcERvQ1M3YTRhbEFhcy1xRGVXSXpSbWUwOFZzMmFKYXk4Q19zbVF1N1ZEU3RJRzZxTjF0OFdYUXhlcGVSQ1FqdVMyLXVKNFRmNHEzOU9Kbml5R1RwTl9kVkRLMENGcWoxQm1xcDdhODE2NklIV29naFc4aWFmT3pORXo3R3B2QmVFb19mLW1JbW9la0M?oc=5
+
+2. Thu · Gold price in India: Rates on December 24 _(FXStreet · +7 similar)_
+   https://news.google.com/rss/articles/CBMipgFBVV95cUxNZk90cmRpczVLa2VzaDNrZlE5YkpKdEtLX0lBX0NUYU5tQUtGa2lrS2F2QTdjQ2pJMUk2SGFVa3YyRkN0QTZRUTBFb1lqVGhFQ3dlNGlNdVhydGpuakxPOHVEcEdNQWVGZFRyZmlVckFDMWctTkpIdHhhd2xyMXc0ZXZERkZLM2FreGFCQ2NRT2FoOEo5a2RTVFowZ2dVYmIzN0hKTW93?oc=5
+
+3. Sat · Gold prices in Egypt fall EGP 180 in one week: Gold Bullion _(Daily News Egypt)_
+   https://news.google.com/rss/articles/CBMingFBVV95cUxOZXBUbGhLaHllNlU0QV9rWmctZ1FCOG9LN2hoTkNDTXRmZllwSlZmVFpmY0JweFhOSGd0VDNtM3g4Y2xzUmQxUTVpejZ3VzM0MEN3SDhHWjBZWVUyaU83MzYxQXNvN1NwWERyZEtKbGNEOTEwcEVJZnlVQ1ZnVk9ERUszSzRaU1RwMmxSS0lCNlhGQklRQjBidUFaQWFVdw?oc=5
+
+4. Sat · Gold Price May Rebound in 2027, Say Goldman Sachs, BoFA, UBS, and Deutsche Bank _(Benzinga · +1 similar)_
+   https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaU9KSGFleWFudDg1N0xXbWtPUVdscUVwWGVrckd1Q0UxZnhObF9kdjRDOWRUMkg4ZDBkNkd1c2J0Z3ZJZTV3QmhfTjN2d0Q3SmpFS1VkUjBmUEwwaDMxOHZjNzE4X1V4ZlFweXZGeVJVczRydWNGekpaU3Q2QVAzd09NVlNIUGhQemRwUm5aV1YzTHRyUzNUUXRtN3hNSFhYakltV21PdmJ4SXF3c0I2ZUZndlA3TE5FMkhVbXlxXzYwQkN4dHB1SXFFdFpYZFZ0?oc=5
+
+5. Sat · BTIG Identifies US Dollar and Real Yields as Potential Drivers of Further Precious Metals Gains _(Yahoo Finance)_
+   https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkFnelJHZEhaM2ZiNFVZQmZrNllHWnJrdkNERWdja1VPdXFNSkFOdzlGUDU1SjJDM3pzTjFKLUU4RHFjMmRzNUZYMDFlNjlzVms0eW8xTUN6NFQxQnViWFVzMzRtdlpqWWYzeTEtSkhJOGNaQkZnTTU2QXhwX2Q1XzMwck9TX29hbGc0c3Q0N05fWWNqMDNwcllLSnpYTHpCZ3c?oc=5
+
+6. Sat · Gold’s Road to Redemption: Wall Street Banks See a Recovery in 2027 After a Brutal Year-End Selloff _(The Dark Side Of The Boom)_
+   https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGJGeXNnQjJLZ1FDUzFnR3hyblNydlp3R1VuczBoanZIN3M1TEJGVFpTcVZIMDlJLUdrN2twZDE4SEdOa2ZQN1RlTTVHM21VcDhMNGxJWk8wUW1LTU8xU1pwVkZxck1adWxwUWNqUnBZY2xrWDI1ekZRV19OTVN5YTctY2toLWs?oc=5
+
+7. Sat · Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 24, 2026 _(Mitrade)_
+   https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk4wZjlpRTFtTXRpYmE4d25icm13SzIybS15MjE2STQ5cUJDTGFRcWs3akpZeHVlWVBaRVdhbUJfeDc0djhlblk1LThlRjdWekxnSS05UXlrZmhXcTZiU25DWTlIREI5SHcxWUlRV2ZOclRvdTJ1aXFGYkhVQU5CdVd5OG5xdEk5eTl3VldwcWxPa19nTl9zcWdB?oc=5
+
+8. Sat · Gold Price Forecast 2027: More Downside Risk Before the Next Rally _(FXEmpire)_
    https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5
 
-2. Silver Is Quietly Losing Ground to an Eight-Week Dollar Run _(Forex.com)_
-   https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0pqR0xZQy04aHJkclVLbmhiUmxBb0NyejB5bFMwYnpRbWI2WEF5bFB6YVRCMVBtZkNSUlFST0QzV1Y5WHV5XzQyZnR2QU5IT0VBaWxPeUdad0g3OTdReUdXNVBjZmlXSzNpMVBWWGNZa2lCWXFoY2taVWVTVlFudENxa1FXcnI1NGFfdllDRDlQSXdyNEhic2xVQUdfSzlZc3hwTlBsUThOUQ?oc=5
-
-3. Aayush Art & Bullion Ltd Market Cap – BSE:AAYUSHBULL _(TradingView)_
+9. Fri · Aayush Art & Bullion Ltd Market Cap – BSE:AAYUSHBULL _(TradingView)_
    https://news.google.com/rss/articles/CBMifkFVX3lxTFBsRmtHdnJqcGpnSDZLWGI4aXJfRUpLYVJTanVvVGJBT1BZaV9UakRONmtudGxYSkYxTkhsSkxjN0dBVXN1cmhGOFI3TExvNVk5S0I4NkYySVR2VlpwaFd3ME5kcHFkWnhONjRNX3EtZ25sUVNTa0I4VGJma3VnUQ?oc=5
 
-4. Gold Analysis: Is XAU/USD Losing Momentum? _(Forex.com · +1 similar)_
-   https://news.google.com/rss/articles/CBMikAFBVV95cUxQc29VSjRMRGFMYkYxTmtvOG9iem5EU0lyOXBqT3NCUlhwYnlycmdqVVFVWUFubWl1UjdPOEhwRkd4WTZ6eGRsRDVaZldJdmVCS3FxVVJVS1VVY3VaMC1ZaDNNai13dS1HOUlqWXF6QU42SDhCNjZOWllpUmhtM0dURExlOXJ5VGF0aUlxemZIZzQ?oc=5
+10. Fri · Gold Price Forecast: Could Bearish Doji Signal a Gap-Down Opening? _(Investing.com)_
+   https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1RqRDQtYjhUU21QMlZaUEV4bnNqV0FOc3RmT0kyZU0yZ2xfMmJqVUpYZzVJLW5kNXpYeGk2cGM3YmlEcjRwQ2pmYkM5WTJSWVVWd2VMMkl3RXFYdFZOc05sTV9EN3gzY3lmZUZqdENRdXA1RXFydlUwVlhyZkQyRW04dmRRTEh5bmt3N1BKQWZvV1J2ZUpyWUNGd2ZxQ09maUY4UFdJbTc3eVZKZEs0?oc=5
 
-5. Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak _(www.stonex.com)_
-   https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1FuSzJtZTIzMXdJM0hKWmdmck9JOXlRM2FkWkUwekpCcVBNZnpNMWszZTVGNVhjdWJyaFJOUW9LZzBOaTJnay00ZmJOMXpxSVZscXpUc2lQckxPbUluT002N29Mb3FtMGtCUTBlalhTTGZZcVpvWU9jMFJxTUZjVlNHeUd2Mm5qaTY4cmg2aWJnTWtZY0c3OFVYM051OW1CTklPc1hyNWFIRndJSzl2UFNVUExTSENqdXJLNUo4ODg2aVd3ek04TW5n?oc=5
+*🛢️ Oil & energy — this week*
+1. Sun · Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset _(oilprice.com)_
+   As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil…
+   https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html
 
-6. Gold price forecast: UBS sees $3,500 support as two more Fed rate hikes threaten bullion in 2027 _(Business Upturn)_
-   https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaUl4amJJT09GckhTbFVjRzZhWC04dUlBSGx1SjVxZjBjSnk0OVlpZFpPYm1LZlNtdHhZT25xMTcyZHdENFlla2dxSUpSWVJMQWNzbHRzb3FES25PNHRVRnAwT1U0djJjRVdWdkEwdk5tZkVKM2doNkRDSVJKSExZdTAyVHJWZGhlbk5BcVBtRzBMeFNjaERCWFd2R3NYQVZ5X1REWko4d1poZTR2cWJXX3Q2czBCRTdRdTZjbi1ESmpyQTlvMzZRaUJ4dURDcnZxdXp1NWx5cmZyTmM?oc=5
+2. Sun · The Hidden Cost of the World’s Nuclear Revival _(oilprice.com)_
+   A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security. Nuclear energy can provide abundant clean power for…
+   https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html
 
-*🛢️ Oil & energy*
-1. Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand _(FXEmpire)_
+3. Sat · Editorial: KOCO President and GM Brent Hensley looks back at what he'll miss most in retirement _(KOCO)_
+   https://news.google.com/rss/articles/CBMilAFBVV95cUxQS2RXdEI0WFhMOVBHR2lJdlpWRUtsS0tiU1N2UW1EbURpY3loUGZ4anJydGlNMFdiY2NFNnZrT0VpZF9Oa0syaWlpOTFfOXBPM1BGdUdLVk45SHU5YmhjYnJlWkl0Ri1Wamh5ZDBCTEFjLU02SUh4eWpFa0FJOUtQUWxkNmxTRnFXRGhnRjA4dWlpaTNa?oc=5
+
+4. Sat · Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports _(investing.com)_
+   https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159
+
+5. Sat · River Brent in Ealing gets new river route with government funds _(BBC)_
+   https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMUNOZl9MaGdNRUxId2Z2dDU2RC1yMjJ5WEI5QUdKelNsT1pLWVJyZGI5TDgwNVNjOVZicnBEelpCd21KVjE2T0JRemoxdy1iNkRQd2xpbEJDRXM?oc=5
+
+6. Sat · Brent crude oil price on Dec 28, 2026 at 5:00 PM EST _(Robinhood · +2 similar)_
+   https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWFhRWRWQ2dZQjRGTUdpaUljWHNyQnFoNVZSbTliQURwVl9xZXRRTDVpM1VHWnVzMnQ0ZjBuaXZuRUlKVWhxQnIwWUtKZ2FvQ24zQU5TdFFJWTZNRGtUZnk4R015dlk2d3R5c1hRa2pmWGh3cDFxZC1BNnBlbFVxLVo1TVZ1eXFLUy1EVVN1ZjlTUS1XN3FickhyOU9RV3dQOVhvTV82dkdfQUlpenUxOXNMNkMxanhYckp5VGdNMEx3cFo5QlFkWkhn?oc=5
+
+7. Sat · Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand _(FXEmpire)_
    https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0JQSk80NDBaOXlkTnNiMUNhUVhrRHNzN3lFUU5ya2g3bHEwM2NPZHRQZ2UwMFZ2VFFqekxoRDcxbzVfSGhuZFEzVnpTTjhCdjgzT0Q3T1pVX29ZSWFoa0hiMHF0ajdoLWpzbmZqTFkxUHlvWjBrODdpTFlsOVJrMy03aEhPT2R0aWlpWlRLZFFiejhDa0tQbTRlMmpPOXVmTTlTOUpESVFTbm8?oc=5
 
-2. Oil Price Forecast: Brent Gains 48% in 2026, but Could Fall to $77 Next Year _(Coinpaper)_
-   https://news.google.com/rss/articles/CBMiogFBVV95cUxQdURwWV9GNURQOVN1alVKZ3gyVG8yRmM2VnpfNThMTWo3aUlTQmhwMlZEZ1pxS1R3SFhCUzk1NXRQYWFobmFqdVl3TnhzYlFYekZ1dGxBRDVyeS1ocEcxdUwxYWE1T1hkQ2x2aWJQMWI0NlZDczd4S3dIM3EzakFmeHRTbGptb0M0UjV1TmJYUmtQTzEyMGpPLVNwNzBacG9weFE?oc=5
+8. Sat · BRENT LAWRENCE _(FloWrestling)_
+   https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnp1aG5EaUNiTmN4MWpmR1lkZUdhbmY4U0hGbHQxWlg5TUE5ckkwbmtSdDNZQmtkalJ2cGlEWjJCU2YtNDZlMFBvNFhuSmVWZm5na1VJdzg3TGx2Y0lRM0djdGtoYzlVb1MzbFRnZDZodW4ta2pZVWE4SEpMS0RMU3VoS3RHdTB3?oc=5
 
-3. Oil Prices Steady At $90 As Brent Eyes 48% Annual Gain _(Arise News)_
-   https://news.google.com/rss/articles/CBMif0FVX3lxTE1nVktWYVAydVNsNjRwRWYtSEhGaVZfNXd3Z3I4MDEzeWFNaGJsQ2toRDBkUjRwQmVnQ3N1eXFsVWg1SURrb1RyaXc2SkM2dkJWT2pNSHhIcmVZbmp5aEx5Y3J6MjFOcXpZUi00YVIyR3V5ZGw2aHhxRmdUZi1MaUk?oc=5
+9. Sat · World’s Largest Wind Farm Begins Operations in North Sea _(oilprice.com)_
+   The blades have started turning on the world’s largest wind farm, located about 74 miles off England’s Norfolk coast. First power was generated from the Hornsea 3 offshore wind farm project, which is jointly owned by…
+   https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html
 
-4. India’s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC _(BusinessLine)_
-   https://news.google.com/rss/articles/CBMi2wFBVV95cUxORnNucnFrZXp3LXV6dWlOYVVqbE1MNGRDMEw1ZFRGeVg5bWxQcE0tYTIzc3ZkbGFHWXgwQ3NNSWxrUjdJUEotTGRIR0x3eUpZUS13RG0zNzNINi04VGtuSm4td2hDT3hmU09rX19HVDdjZ2RUM0Z1YkxxX0FTbGVwNFRoeVZJTEctR3lsRWlybE1JMGpldEZWa0ItV2VKVkFMMHI5bVNuMW94RHRNMFNxSWk1clFRQWhqZmRMX2loQm1zZnZCZEVqblNtdjRfYkNldWtSOVZ2R1dHaGPSAeIBQVVfeXFMTTJsVVJZMVV1YXp5T0hMMDdIX3htWWl6Smt6RVdIanJUYkJOUUFuNVJMWE5MNldTakhZVUsyUVl3RGpIVmw4S2tzeElyaDBFemFTY1ZfUjNIWmpaX3h4WC05VXlsV2RRM3BlY3V2YUpWdUxnVDVobVBoMXA3X05lS1BpZ0U1TkZaQXJSRUZ5dDJzRk9tMmYzYUk5RUdfYmZtNDNlLWFDdGxuc29RWGtQWFA1WEdEUW02dVVtMWc0dFBESkcybmVEZHlJc2xzTmRJQkpteWlqbkJsaWRNU0hnMkxSQQ?oc=5
+10. Sat · Brent Crude Price: $90.80 Last Close; Tanker Hit Off Jubail _(globaloilshock.com · +3 similar)_
+   https://news.google.com/rss/articles/CBMinAFBVV95cUxOclhUNXUxRThobnJ0MUEzY0dpbnNyNTktYm4zazk1U1BBYWZ2bEQtNUh0MjlVVEhjLWM1NTBmMXhYRlBlUXRpRGk1RUNtbUloNGpZc1EwZEtaQ040UWZYSlNKSmhhNXpsaUk2RnJQcWZwNGJtcmthN2VkTTlTLXBTd3N1SFFfT09zbVNFVzEyZXFjUGZ2WTc5ZGRFM00?oc=5
 
-5. Oil steady as Iran fears ease; crude set for 40% annual gain _(investing.com · +2 similar)_
-   https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601
+*🏛️ Politics & geopolitics — this week*
+1. Sun · Lu Shiow-yen suggests KMT and TPP consider coalition government if they win Taiwan’s 2028 election _(联合早报)_
+   https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcllqWW5kMVpQWk8wM1VGZVZUcF90Mm53MWVtc3BfdGRtNUNiamdMcDJ6Q2k0VFdmVXhiaTRtVkFaSEp6Y0syYlo1MEphbl9xR0N1SXk0RHZkUGt3TjdoXzdVemEwSTNhTnk2RERmTXhMVXlhU2RmTnZhNnBMWTZBdXdfTElwaG5fLWZ2Z1dNZmZ5WExfbWlPM2tGNHNLR1RKXzFHY0wwTTR0SzA5S0lUdFFmN2VVTTIwOWNWejgyemJFVUJEQmcxa0Z1QkVNT3pfOENv?oc=5
 
-6. 6 GTA 6 Christmas Easter Eggs and Where to Find Them _(VICE)_
-   https://news.google.com/rss/articles/CBMiekFVX3lxTFB2VW1DU1EtN2d5djJ3MU95d3NLdnZoRUF1anFzenpacnZUZEFGVTBBWHlSVHQ0RnlIdm5udXFpSzRlSHNSSmF6UnFncEZaZXRsVGI3QW5vWlpSMHBBV3Jnbms2WnRDZmJOUThzTC1fd1BfdHpuUU5uNm5n?oc=5
+2. Sun · Naira will rebound despite election anxiety, says economist _(The Nation Newspaper)_
+   https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVJOWmxpUHdiU0RQTmpfLXZfQUhKZnpYWXNxdTM5X2VPRGo2QnNYM25CZGpnN3p3d2ZMS2hSMi02RzBEUTd6YnptSUphMkNDU0hqNWFpNkRCSDR4Y1NzSlF6SVUyUW5lSTlqb2VCWl9QMmZPSDE5TFduNmp3QVFmbWRCWWFQU3JVQVdST1g4UWlUUGPSAZgBQVVfeXFMTk84ZFhDaVJYZldKN1lLb2p6SHBwMlp6bGFGR293bFlJdGY4cl9TN09CN2IzR2JrcDFYNWdtQjlVWjdkdjhYWjJHYURDeEt1SkFrek9zWGRrMVdVN2kzdm8yV3FBQTFXMVZ3cUJsdVBwcVk4ZndBTU40dUJtb0NsWjV2WGVUbmVpakFxWDFhUkxmV1VJNVowdjI?oc=5
 
-*🏛️ Politics & geopolitics*
-1. Russia accuses US of seeking to push it out of energy markets _(وكالة سبأ)_
-   https://news.google.com/rss/articles/CBMiT0FVX3lxTE15ckdDcnQ0TjFjMjRqZU55UTA2VkNxUDR2RWF5TDZOVnNJX3pMcDVZRUVkMVJHbFljMFVfQktPWThOX09TZy1wNTQ3RnVTN1U?oc=5
+3. Wed · Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz _(Crude Oil Prices Today | OilPrice.com · +8 similar)_
+   https://news.google.com/rss/articles/CBMivAFBVV95cUxPVm5RdnZBdkc5SjZRYWFxcnphU0NWVHRYR2hDT3BHeVpycTQtZUpEOEFmQzBxay00dmdjTkpEYWtnbzdiTkM0S3BTaEVzdTR5RGVBSnNqRVEyaHZLZm13OW9PRWVJNzBfQUVsM3VnZWhOQlVhZF9nZ180VWFWZndnV1ZhRmt0SUE5dXMwb05VdzVSMmhqSTVWLWlmUk1TZHQwWUNrU19qYVJfczJaUHNFaU5KdzZLLVJXMXZRbdIBwgFBVV95cUxPQzV2WlJlcTFKRGh3TnVocFVMdVpHWllTZlBqUDE0TTJTS0tVRk9OSm0wUF9BaE9PUElOeGhvY2RKaGtLMVd6ODFlVWV6QzhMdmJjcTdnMjlJNFVPQ3lOWHFlRUNnaUpqNmp4ZjNTVGktTHZZMkhINTAwX2Z4eDY2ODRuQVpERnRlTEt6RVl1S09RLTNnX2VQcVJCdnljRlJaWEZHX2dzN1VmZ0VXTDcwdUpwdlZpT3JkRnc0cF9Bamhldw?oc=5
 
-2. How Will Iran’s Regime Survive 2027 Without Oil Revenues? _(National Council of Resistance of Iran - NCRI)_
-   https://news.google.com/rss/articles/CBMingFBVV95cUxOV1NhRWp0MjJWOHFjZGI3S1BVTXJDOExXWjF4RkFLRUxpRGV3QVBuQ1JsUnVFUl9mRWNCWktJMmFzU1NDbWE5N3U3T1Y1eUhlM3h4RTgxdUJ2bTNaZW1OckZ4MWpSN1RZQXRjSDNpUkNhZHptTElIZE9uYkxhTEpOMWZfRm5YS3dadjJOTXI3UEtUZGlHSF9GSk1EOWViQQ?oc=5
+4. Sun · Four EU countries let Turkey off the hook despite repeated warnings from Cyprus _(Knews, Kathimerini)_
+   https://news.google.com/rss/articles/CBMivAFBVV95cUxORktXd21ra3ZheC1YVFNNQzhkMVp2MzRRMWN1NWF3d3hoTDR4LU4tSDBBNEozOEYwamdjc3pSM2QxY2dOMXZ3YzdsWURVMmtOeE5JWDZJWld5cjJUNXpfZV9SSEFqSjh5QnlyT2VrWDZFMkd1RTRiRDBrZy05YlhQaVpyOU9uWlVySWtMVzVndEJTMjd3NUNiQlcxdGtPUkxIMWpCNzlDcTFOZWdLNGk1SUhQektPd3BuR19DeA?oc=5
 
-3. ‘Cuba has the right to build its own society and to help others’ _(The Militant)_
-   https://news.google.com/rss/articles/CBMinwFBVV95cUxOU0k0MHpZU3dqZzcweWZMVzFIZlJkQnVmcHBVa3dSYVJVdHdoek9MbUpDNGU5RVdqb3pMUFptTTA4VUlNX2lvSEIya2VTa3BMd1lWaVpDN0NkbzRHN2FtZDdZbUFxZHVVY2dsUF9ScEg3aVpSc3daMzZYNGxja0ZtTmNJaVNwQXUxbnQ2VTBTcVF4YmhUUmRmbDRjck1MalE?oc=5
+5. Sun · Serbia votes in presidential election as students remove parts of Vucic's power structure _(News4JAX)_
+   https://news.google.com/rss/articles/CBMizgFBVV95cUxPVEIzeVV4MjVoWk9ZeHd5dlZsS0tjR1dfSEZjUzk2bG5vdVNDVUpWaHFjRXJGeHJfNC1iSjM4d1RlbkxFWGkyUHVSNHgtbHJVTUZyQktUQllVbWJucXlXejlSbk9IS2N2M1dxT0xEbWxJemxBNWpsSkVINmhWQ1RXYXN5WjlQbldVRUMwUmNzam5USWEtaVFqZWc0WnRSQVV4bHMwM2pzdk5TYUVNUTdob0x6b05xZlNzVjN4M0NCUGQ5eFdvV0ZoRi1SaExLUQ?oc=5
 
-4. Iran's Christmas message to America: threats, conspiracy theories and psychological warfare _(Ynetnews)_
-   https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kaDFIZVBPOTdqNzR3Wks0QkU1Nm9qc0R3eGVINmVNNEVsd3ZQVWluV3ZSV1A5VmhZVGpiU09YS1JJVzBVZVJMRWtlYW5uQm9nVHNGcXR5RQ?oc=5
+6. Sun · 2027: Atiku Releases Details On Restoring Subsidies, Addressing Police Welfare Next Week _(LEADERSHIP Newspapers)_
+   https://news.google.com/rss/articles/CBMisgFBVV95cUxNRngxUUlES19sTC1MUWozLTNkZ1hRSHdxU3pnQVhxQ0VtUzJTNXBSQjlUNlc0c1VIYjl2WGw4YjdxNlZuT1hGSFZEaDBjVHlvdlZjWnZMZkZaOUpKbXpjQnJ4V0F1Ul9QZFdfc1NZRmJwSnVod05lbTAzWUd4SVNhaEVHelRCT2dhcEY0cHowSmhYdVc2Y3ZSU084Q1FOSnZSdGExUkRjbU5DMEhreXphTUpB?oc=5
 
-5. War Room Alerts (@warroomalerts) _(Substack)_
-   https://news.google.com/rss/articles/CBMiYkFVX3lxTE95TldIS1pPWHhTdkZ3VzU3SkJjc3pFSzE1emhYODN6c1hOanRXT1dNOThtNG1KYTBLZXJBU3dSdFplQTNGV1pXaVBtbmNRck1ZanpudTdFOER0a0VWRWhxMXBn?oc=5
+7. Sun · Hormuz attacks cause ‘catastrophic’ oil spills _(Financial Times)_
+   https://news.google.com/rss/articles/CBMicEFVX3lxTFBIQWFmZGtQTVpna1ZCWHh0a21KN1RYNjAtc2x3OXNDb0ZmLS1xd2pLZ1g3a1pOa1VqNnFxSk55X2FOOG1TbmlxUExYQjNjaG9xeE9pWXZMV0wtRGNjVGRwSFg5WG9lS1Yya1hrdk12aGk?oc=5
 
-6. Economic Expert's View: Beyond tariffs, there's economic value in being a good neighbor _(Duluth News Tribune)_
-   https://news.google.com/rss/articles/CBMizgFBVV95cUxPMzB4SVFNOVcwcGRkanF3TTJ4RWx3OTRkYW5Tdlh3eDQ2d1BGTVlOV0ZFWjlCY2tuZElWTW1kVXU0WWItMGFHazBNdHVzdFlEa2I1QWZudkgyREd1R0V4SzVXRUk0ZUI3M3VPaFNESWx4MXZVY1JYTjgyLXRmYTZ2Y1V1ZXNvclZxVWNGRHBZdXNmYTRxanZ5NldnSFhGQUFoLXFScXNxQU9qTVlhR3JyUE9jdDZ1MWt2UUVYemgxU0RSbjdUdUNWNEIyOFRJQQ?oc=5
+8. Sun · As Election Spending Surges, CBN Battles a Rising Tide of Cash _(THISDAYLIVE)_
+   https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmlvQUN2ek4wcVNQZWhPQ0VPLVVtdldyZ1JmTGFtaS1kUkI5bG55blNMUDN1Qk5TVUg1YXpXX01iOGVpN2paSU01MFlzMWpKQnFLdnZqaElCdkVWbDJyeGNMVlB5aXdnUy1sQXpzaXlwa3ZrbHp6VDN3cDF0NnhFckRDOXhwVU1MY3NhZzJFRkpIdDlocGZZaGtUYzFBMUZ3M0Q4?oc=5
+
+9. Sun · The US naval blockade is strangling Iran's economy, and Tehran's budget assumes zero oil revenue _(Fortune · +1 similar)_
+   https://news.google.com/rss/articles/CBMilgFBVV95cUxQYm5scm1RRGhKNGRnRERlZWV5Z3BnVGtzUEZKZkc1blZaQVRnSFo0UE5kUFJhZ1RBQU5Fd0ZWWkdwTTl3LVhHak9BbEE2akhOSk1kT0F2ZWhlaE9LMTFBV2Z5MEVTem8zdXQzMWFhZ0RQWTdmYUlFb1VWT0E1ZTQtcHZCVDlZRWl4SGh0T0phMGgtV3BPSmc?oc=5
+
+10. Sun · Iran fuel crisis deepens amid war and sanctions _(DW.com)_
+   https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR?oc=5
+
+*🔭 Week-ahead previews & positioning*
+1. Sun · Gold Price Forecast: Gold, silver prices likely to remain volatile this week amid thin holiday trading _(The Times of India)_
+   https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYWQ3OGlTamtKQWhWTTJfcmFvVWw0MmgzUFZQdnNfaFNjNkZHSjJfWXZFbjdoMkxzbkFGMWthRnRGV0RSZTl4Z3pMaldKU191UHhuQTZZNjdCbG1CdWhZTVFPVDREd3lRRmtObEVqRk5IeUhIRk5qWURybkVFNVFIOFljX0lvRFlienU2bVBBcnF0OG56aXB2b2VnaFdPNzAyclFvN3A2dVpkanFKVTZoQ2VVWk1qRFhyWnVLRkFDdjZ5N0ZkZTFOMGRQQ2Z6eFlHZm04aHh3dUt0UXdjV2VVanNuZVpqM2h2NV9iREFTNzVXMk1MX2V2MFd3?oc=5
+
+2. Sun · Gold, Silver Volatility Expected Amid Fed Minutes, Holidays _(Rediff MoneyWiz)_
+   https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkJnOHlHb29tTFFGc0VnVlVneGx4LXlfb3V3dGpfT2xwRUdYNHQ1QXg1VkhWNFB1UDhucGwxb3BDSU90RldjVUpJU2E4Zm5IWTB1X3o0d0NISVByM3FKMWJLWmdnUG1IbVRTRTFhTTdMOU1fWGFNLUJtTkFKM2VVZTdvb2d5QzFOYUZZRTFwNmNrV0tCUFVZMXFxd1pBNVJoTC1ETmNNcHZJSk5KNmfSAbMBQVVfeXFMT05zTnl5U2x2dFcxMHRWWUdud1UwTU5FbjZJUjZrVHJTamdPc0kxakpLQ3A5Z1Y5UnJIVWl6TUxPSVg2dDBsMlpRNmIydVpVRU1uRWlnMVZIakJJV0FOUnZLcktSN0tlb19XRUhXV1hCa3ZQNU1SVm9UdTFfbHRoTkF2b2UzWnNoRG9wZER2TmdJY2FINEgzUXE3ZlRiMGdtRWU0YncxU2p4YkRhNFUwYVFrbWM?oc=5
+
+3. Sun · The Week Ahead: Fed December Minutes Due, Tesla Deliveries Poised for Record as US Stocks Wrap Up Year _(TradingKey)_
+   https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT0RSbUtmZTN4al9JdEdIYS1QakxlNVVqck41TnJEMjBkSDMyQm5kcmhPc3g0ck5jU1RyLWo5Tm1PODBwYmVFTF9BME1yQTRZb1k3ZnVlUnZlSGpsRW9IMnR5akd2TGNVVWpHMzJ3dFRjWV82LTBuM3NyOGZKcHB6cTlrVHVaQjJXdW9NQnA5cTFoVkJfbkxocFJURm5Id2p2bkdTWUppSk5wVlM4anFqRG4zSjZDdnoyNXNBVE9obmlldnc2X1NYSWFJdG1KTHozWlExQi1QQXdxa1lKNzZNRmdxY3pSdw?oc=5
+
+4. Sun · Market Currents: Truce Be Told _(TipRanks)_
+   https://news.google.com/rss/articles/CBMia0FVX3lxTE0ySWFMSXppWFB4MmQxeTlGa1RmMFV5NUgxOHoyc3lQMzBfOHlRRGFoRHh1ejltQUpHRm1UYlVlZm1kNXRiZC1fS0JsT1VvTkQwQ01icVY5WGNsck9VbEtub3QybVVUc0gxclU0?oc=5
+
+5. Sun · Ahead of Market: 10 things that will decide D-Street action on Monday _(The Economic Times)_
+   https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOHI4ZHVmUVZxLUI4M1VyaU4yRHZWMy12UEFXRDJrSTFIWnpVaElrbnVLTm5TRW9fdjBXN3I4cDhXYVE0OVdlcFY2cFBVS0lrdUNLS0VuZTlKVVVBbzlnS3ZUQkMyT2ZDZjVPdGU2TUszZGFyVDlqdHZHRHNSNGdHVkVOR2NmaTE4SFU4WENhRG9DZFBMdEI5WFhoWERteHVBZGlBRWV0X3VDZEFoendhdjh2MWNPR3J6S2E3bjY4Y1lLa01paTU3aWJQNU9wWUJ0WG5OTUl1VFBUQdIB3wFBVV95cUxORHQwaGRKZWNFMXVUemRQQXFscVNqRHpqYXo2WThEeFNvYS1fbFJyaFhZNDJkbVlUdG5FY2h0SWtNZklIWW5CZ05jNmhIcno5RFlxUUV0SXd2NWdKeUYzanY4dXVLeHB5SS00aHJfd0NUUy14R3pvUUdWY3IzcVFqNjVUQW5Lb1RhcXNZalFNenZhRVdKMXp0eFM1WF9ZWUJwb084VVB4Njg0WlAxMmN5Zk9iZ1BmRW9QR0xLTHZRTmNreGJGd2puS3AzeWZCRVRJSFJkWTNmTExKQXJaVHFR?oc=5
+
+6. Sun · The Week That Was, The Week Ahead: Macro and Markets, December 27 _(TipRanks)_
+   https://news.google.com/rss/articles/CBMilwFBVV95cUxOMXF3SWxFZDFXUHRNYWo3TEtsY1BTOUdjaDhsRjhTclFxRUdfMEhSRTFUWHhPMGotV1hPTk9VejkyM3FVM0hoajVkWDVqTVlEaWRGX2tKaURKVWJ5NGRVaFFCZ1ZHU3JWMzhIOTd2ZVRjdUcyOUxZWGo3VFNkd1hIZVRlSWtQTk9lM21TcWNhNnZUTy1FeUhR?oc=5
+
+7. Sun · US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 _(The Business Times)_
+   https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5
+
+8. Sun · Week ahead: NIFTY50 monthly expiry, auto sales, US Fed minutes and FIIs activity among key market triggers to watch _(Upstox)_
+   https://news.google.com/rss/articles/CBMihAJBVV95cUxNQXhCSThEM1VYRUpVNTBHQkh6YmpYRU1XMUg3Rzd2TG5FRkNKeU9BR0V1VG9ucWlLVXZZdUhPTmk2Zkh5M3VMaTVFbG9remJSdzF6RTBNZEZJcU5qRDFSWE10Sm9aZWJjY1N3dUstQ3k2aVRmNU5MSlFlelZmNkd5TlhQZlhJVUpHVTBNXy13S0xiVVNVX3FpclVZN0xQU0VUSzdJdzl3SXhJMVVvM2FUNkY2RDQ1N2lFQkxlYl83dU1ZZTUyQUZEcGZpZVY0SkhfMUxYOV84Mnh4RWl2c05JeFNhbkl2WGVHQURmTkVlUzFVWFUyM191aTZBYTJ2SHpFWll0eQ?oc=5
+
+9. Sun · IRCTC, Indian Oil, Vedanta Aluminium in focus: List of upcoming dividend stocks, buybacks, stock splits this week _(Upstox · +1 similar)_
+   https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMnN0QURWYnVZWWo3ZFhVVnJwNmY1bEg5a2VsNEVuWnlOQmlZU0FPSzdNVl9KZk9lMkdpcE1NM2w2eDdBbnlqU0tLX1N0SDhkMHh2Mkd5QzVoTEJsNC1zOWFNR1o3S2pnYk9KUDRVNjc3X0kxcmN1ZFNUMjhIR3dzM1J4bnlybFZOM21TNmhMSi1UY2JuZ05LM1UySzBWV09LM1dfMTRHdzcwNWNKTmVTRWpTR3g5NU1RaE5YX3N5VnRibUVyZ1JfZlN5NTJUM2VCajNjWTEyVHRlWUpadEZiX0ktNnhiX19qQjJTSmx6TWFHR3FFWWtadW5Gdw?oc=5
+
+10. Sun · Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this week _(The Economic Times)_
+   https://news.google.com/rss/articles/CBMijwJBVV95cUxNMzBPZzdCTGVrYWwyTFRrV3NqdXNUQTA5MC14NUpzaWtMbmZqU0QyclA0NzJ0N3NmSDZtNDhqQUsyRUR2d25jVE9Jd3JFTHk4V0pIYmd2Smw3QS1iNDl1TTFtOGtaOHhSblM3Z0dZVFlhUkZ4aHF4WF9nWHhPUW9YWEZrR2hQZm91cTVZUkRWT2FJUW40M1Vpa3pIRzhxVjRzb1JfVk1pWW5JX1R4QUVTTl9GWUg5NXhJRVZyeGZQUFRlWEU1MkRCeHJJd1N3ZTliRldBTG00NXdObHZMaUZyOWJILVZmdHV0eWgyZ2N2bUFSaDlOTTNFamZGYUd0MUl5a3dpY2JEZU9Oa09rSUFr?oc=5
 
 _Sources: Yahoo Finance, Forex Factory, FXStreet, Investing.com, OilPrice.com, Google News. 🔴⚡ = top-tier release (rate decision, NFP, CPI, PCE). Where several outlets report the same event, the most trusted is shown. ⭐ ratings and summaries are AI-generated. Information only, not investment advice._
