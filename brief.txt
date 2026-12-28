@@ -1,104 +1,102 @@
 *FX • Gold • Oil Brief* | Daily
-Monday, 28 December 2026 • 01:09 PM NPT
+Tuesday, 29 December 2026 • 03:26 AM NPT
 
 *📊 Price snapshot* (vs prev. close)
-DXY: 106.36 +0.29%
-EUR/USD: 1.0686 +0.11%
-GBP/USD: 1.2769 +0.15%
-USD/JPY: 162.50 +0.43%
-AUD/USD: 0.6490 -0.20%
-NZD/USD: 0.5371 -0.12%
-USD/CAD: 1.4348 -0.13%
-USD/CHF: 0.8644 -0.12%
-EUR/JPY: 173.59 +0.52%
-GBP/JPY: 207.43 +0.56%
-AUD/JPY: 105.40 +0.19%
-NZD/JPY: 87.23 +0.29%
-Gold: 3,611.5 -0.97%
-Silver: 41.88 -1.29%
-WTI: 81.24 +0.38%
-Brent: 88.55 -2.48%
-US 10Y %: 5.028 +0.00%
-S&P 500: 7,431 +0.71%
-VIX: 14.82 -5.48%
+DXY: 106.42 +0.34%
+EUR/USD: 1.0671 -0.03%
+GBP/USD: 1.2774 +0.19%
+USD/JPY: 162.74 +0.57%
+AUD/USD: 0.6514 +0.17%
+NZD/USD: 0.5380 +0.05%
+USD/CAD: 1.4353 -0.10%
+USD/CHF: 0.8651 -0.04%
+EUR/JPY: 173.61 +0.54%
+GBP/JPY: 207.86 +0.77%
+AUD/JPY: 105.96 +0.72%
+NZD/JPY: 87.47 +0.57%
+Gold: 3,607.0 -1.09%
+Silver: 42.05 -0.89%
+WTI: 80.16 -0.95%
+Brent: 88.12 -2.95%
+US 10Y %: 5.036 +0.16%
+S&P 500: 7,419 -0.16%
+VIX: 15.43 +4.12%
+
+*🧭 Market picture*
+USD & majors:
+The DXY rose 0.34% to 106.42, with the dollar climbing on chip curbs and Cuba strikes ahead of US Consumer Confidence data. USD/JPY advanced 0.57% to 162.74 despite the Bank of Japan raising rates to 1.5%, while EUR/USD slipped 0.03% to 1.0671. Meanwhile, Donald Trump labeled the Federal Reserve the 'most dangerous enemy' of the U.S. while demanding lower rates.
+
+Gold:
+Gold dropped 1.09% to 3,607.0 as a firmer dollar and elevated Fed rate hike bets weighed on prices.
+
+Oil:
+Brent tumbled 2.95% to 88.12 and WTI fell 0.95% to 80.16 amid US-Iran peace hopes and dollar strength, shaking off US strikes on Cuba. Positioning notes show speculators bought significantly more Brent than WTI, even as high tanker rates and slumping Gulf Coast exports widened the U.S. goods trade deficit.
+
+Risk mood:
+Risk sentiment was pressured as the US 10-year yield rose 0.16% to 5.036%, the S&P 500 dipped 0.16% to 7,419, and the VIX advanced 4.12% to 15.43.
+
+Political risk:
+Hormuz shipping flows and tanker attacks remain the primary geopolitical channels threatening supply disruptions across energy markets.
+
+Watch today:
+- German ifo index
+- US Consumer Confidence
+- Developments around Hormuz tanker flows
+
+*🔥 Top-rated stories*
+⭐⭐⭐⭐ Stock Market Update: Asian Stocks Rally as Bank of Japan Raises Rates to 1.5% _(InsuranceNewsNet)_
+   📊 JPY ↑ | USD/JPY ↓
+   https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0dyN0U4RDc0WGljNFJSbXFTVjVGbUhWRnZHQWp1VEF6Mzg4ZFpQTk9CU0xkT3E1S2QwajR2YjhnY3hDVXZRNUFHUy1GbXJWUGxyRWtwZnZ2ZVhLSlpZc2plYnp4UFdCVjdqemRwbHRjR1F2SF85YlFzNGRiN3VOUTNQNVZaVkxDcURleUhmTHB4b0MwZXJDVXF0ZlYzczlyZlYwSU5GNnVfUjNBVE90SDlaNA?oc=5
+
+⭐⭐⭐⭐ Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus _(Bloomberg.com · +12 similar)_
+   📊 Oil ↑
+   https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5
 
 *🗓️ Next 24h — key events (NPT)*
 No high/medium-impact releases scheduled.
 
 *💱 FX & central banks*
-1. The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates _(CNBC · +12 similar)_
+1. ⭐⭐⭐ Dollar climbs on chip curbs, Cuba strikes _(Reuters · +4 similar)_
+   📊 USD ↑ | EUR, GBP ↓
+   https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5
+
+2. ⭐⭐⭐ The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates _(CNBC · +22 similar)_
+   📊 USD ↔ | Gold ↑
    https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5
 
-2. Forex reserves in July hit new high _(Manila Standard)_
-   https://news.google.com/rss/articles/CBMie0FVX3lxTFBCREVfUmIwVUhXSEFoZnY5cGtudVg1Y0h0bDJGejVrU21NWDBJT0JOYm11R1QxMXdnejdMUHkxZjB5NlRNSFZxSU00emd3bUVkZ0cxVlphQzZrWEY4WkVCT1liQVJHT0s0M2ljODdjT0VWOGdaLUpxVUhYTQ?oc=5
+3. ⭐⭐ Forex Today: US Dollar extends rally ahead of US Consumer Confidence _(FXStreet)_
+   📊 USD ↑
+   https://news.google.com/rss/articles/CBMirwFBVV95cUxOanBlMVhlSnlRcnIzV2h0NlhySTBRUmlsNGctZGVDMGNnNjhVRmlnX2UxQUxJeGF2TldSblIzU0ZwM21LMldiYzBlcEsxZm1JOFVETVJoSmNQWXRUdU5aYTI1MUR1Q3YyU3JEQVpDck8yZ1ltSG9TTm9FV0MxTHktc1dhbmdmbzdjZmZEcXI4cFMyVVJFVHhUSVdTc3hibmlqUjY5SGFFd2s1X3V6bVpB?oc=5
 
-3. ECB vs PSL: Gould’s Sustainability Jab Sparks Accusations of ‘Colonial’ Double Standards _(Sportscape Magazine)_
-   https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdzVJZ3hLZTBvU3RPbjc5TTBlRjE4YVVFazBHOTFMMkMzYVpfNEowVDNOZ1VKckpjQXhXdDhEdFhqY0NqRW1FeHVCOEoxbExZLTk3dnFjNXJCeHowVkVaTmdiMGhINWRNcWYwX3FCM0JRclcwRTAzdzlkT2JMb0dkV0lxRmV6RlJGRFcwejFzMTk4U293X2dkbEZ6RktBdjVrUkVoNUpIMzV2N1dsMTZnZmZUNTFrS3Z2X3RuS1h0QkdMUQ?oc=5
-
-4. S. Korean won weakens slightly against U.S. dollar _(Yonhap News Agency)_
-   https://news.google.com/rss/articles/CBMiWkFVX3lxTE90TnJhWGxMektheTdVcWNLTDlaQXZvdFU0UWlCejIxRWhaNGU3TmNsYThSbHdHTTdEMW9aVHMyLVFoNkh3N01ndWprZEdWcy1senA3cDlISVZPdw?oc=5
-
-5. News by CNBC TV18 on TradingView, 2026-12-28 — cnbctv:929d41b0e094b:0 _(TradingView · +2 similar)_
-   https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KNUJDWng2TFFHLVlSZmFYbHIwOW9EcWRyeXVNOUVqbWtJRHY0Z3d4eDNQU05jcnE0Znk1enpMQ3AzVGxVaWJSekw2d19xSmoxbEhWTjJzNTI0YXF6NUV0cFdtUzU3QzA?oc=5
-
-6. US Dollar Buckles Up for More Gains. Forecast as of 28.12.2026 _(LiteFinance)_
-   https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTEI1UThLNTFQdElRZ1l4VVY4eXdlcVJwYXJFYmZZZDBySGFTcDlMZEtlRVNwVVFtU0RPRjU3SlVGQmZYT3llQUVLaHFMRzkySV9PZHdOc3VBcFRfZzhJcHdZekZhVHZ1dXNzck9RLS15UTlmRkZadXp2OW83aDBuZ2ZSVmlzdEVGSzc4LWI4T0FXbVNZUUl1NXlrQVh0V3BSQ2pzVno3b0Y4M0toX2JIWG1DNlNlX1VjOW1lN1dIVG8wVnpCcGJoenREVTBRbVFjaDNZQTBYN043NEQtRmVFcU1n?oc=5
+4. ⭐⭐ European Open: Index futures cautiously higher, German ifo up next _(Forex.com)_
+   📊 EUR ↔
+   https://news.google.com/rss/articles/CBMisAFBVV95cUxQNWV5YU1YS1U2U2lGYnc0X0N0UUN4bWFES1lIamt1Yi12TFJ4SjlkdXczcl9QREpSM1ZBUDk2TVB2RHJCNnFfMk9zdmlsd0NLT1NiNENrQW9NZGV5VXhGNl95RjhxSVFfSFRGYlkxQ05RWHFzVGxPOGh6bC1EU3JhR1E5bTJSX0FPU0pNRnpwQnd6Q1hnVHU0MFdtX3FldU85TlVHVFFGT0dlbWJuaVpkcA?oc=5
 
 *🥇 Gold*
-1. Gold Price Forecast: XAU/USD Falls as Hawkish Fed Outlook Supports Dollar _(FXLeaders · +3 similar)_
-   https://news.google.com/rss/articles/CBMingFBVV95cUxOWVQxR0JFd050aHVUakNDYnZWdVE4emVJMWNIWFROczMwNGNtV0NMSHpia3pZVl9NUGhpNngwN1FXOXNEcmUxN0I2d3VEckFadlJBcno1c2tjUWdPeTVsZmxjQ3l6QkJEc1BZMUY0MEI0MVBNVGZHcWdLNlJ2SFo1enFwMjBsSTJZR3lvZHNKaVBtRGpocWlZSFNiM09qZw?oc=5
-
-2. Gold prices slip as Fed rate hike bets, firm dollar weigh _(investing.com · +5 similar)_
+1. ⭐⭐⭐ Gold prices slip as Fed rate hike bets, firm dollar weigh _(investing.com · +18 similar)_
+   📊 Gold ↓ | USD ↑
    https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231
 
-3. Gold price in India: Rates on December 28 _(FXStreet · +5 similar)_
-   https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlo5eXZBa1o5dHJXVUZqWnpaXzVVVGs0eGFqT25hdFJGcDZ3M2NxUUNYTnZKalNKTFRmT2FRbEJwcFk4djJzdmQwc2pXNWNYWUJ2Q1Zyd09Zd1NwcG9PbHN5dThpUzVlM0gyWDkzZ2pvNExpNzRPVkkxaHM2STk5WXZLX2FHWVBfZlVFUlJyTjNiYTVaTVlvam90WVVueVpwZzRlaDNB?oc=5
-
-4. Gold and Silver Prices Edge Lower Across Indian Bullion Markets, Dulling Precious Metals’ Shine _(Hindusthan Samachar English)_
-   https://news.google.com/rss/articles/CBMijgFBVV95cUxQamxTenp3c0d0UVpsdDBaQVNQMGdvYkJSQ0xmM1hjbDRNZVZ1TWVrLVlfcFlwZkQtX0dzaUtRRzh5bVdVSjdXZWlIZnF2NEhiUmc4QlR3UnJLRlloZzhPQVFiOThBbGlMTjUyb2RUUVQ2M19fTDcySG9mazF1aUNsOTNRclNBTzFLSEtVYUVR?oc=5
-
-5. Gold, silver prices slide again: Rising crude, rate hike fears weigh on bullion; expert weighs in _(Business Today)_
-   https://news.google.com/rss/articles/CBMi6gFBVV95cUxPV0RQNlFjVTUxV09ud0d5NFpmb0xwZWw4RHVhSzNoOUZLSDFIdWE4SWI2ZDB6eC14YlhZZ1lFSGZLdXdESlQzWkNGZmtXVkktM0FNeEZRTzdnc3Z4SUJPTnZlcDJSa3Z2dktEWEFPdkJ6TGR1T3Zvek9wMkdMbzYwRUkwUjlUNHNkdmtBNm9QaGdwSVNMSkl6OUZvVl93Umt0S2huOTlVUmVORXVSY29ZSmFXbmFsT3gxT2F3bTdNYm9HNERTUHVickRrNlpOLURNclhQbjhySkZ1dWVyc1U1Z05kXzNsT2JVTFHSAe8BQVVfeXFMUFZmVzR0cUt0UUpSMnQ1djU1cXFKZ1lhWDRYQWs1b1N4Mmk1Sng1ZUJ1RjAzYW1jdDVTZkJ2ZDBFdUZkLXptODBoS2hQekRUU2FWS2ZRenRZdnVXQk5LNDR5SWJBWmZqVkFtcTZoSjJyV0YzQlpILUVXQ1M4MFNEV2c1Sk9hZnd4cll4QXZkZVdfbWFhVzg3WjFrcU5ENFp1aU1Gb2oySjhMMHJ3RWYxSGFTeUswUmhOTExKT1FhbHVEazhtMlpSMjhMblRVS3B0ZDFTSWV0UmpGZTc5UldyZzdkUmh3bVdhTU95U1NUMHM?oc=5
-
-6. Gold rate today, December 28, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, M _(The Economic Times)_
-   https://news.google.com/rss/articles/CBMisAJBVV95cUxQNmR0bG81UXpzbTBBM3Mzcy03WWlsRVd6Q0pwR0JzUkh5UXNqTmJsZkF1S05XVzk1c1Y3RkducEFRS0ZGRU9rXzBTOG52MmdmRGY3cDdwX1NpdTlueVE4bnV6bHRCVDFVaEJJLTN5RFE1WllxaFFGUk9wUDhjODY0TTJ6U1FWR3h3R0FheDJlbjZJN1dHZHdielV4SHd3M2N4UjI5M1NDRjlqM3hiZmtSREdnZnhzeF95dEhMS3U2aC03WE43aFBZRmF4TGdvcHI4NDFjcGJ0WWl4Yjl3a2dRMU01TmFQMDFJWEF1WWU2TGJmdm5rZEdFSTJKbEFHNWVENnNRaFdSYWh2VDQyWC1wTnBKbDJ5T3lFckdMTnNMcTAydHBxdjQ2WXVMeEZoYmda0gG2AkFVX3lxTE1LbEZhMXI4ci1sLV9jV01sZXBTcWNQb2oxdFh0dVVjRTlxWFdvX0M4WmRBaTExb1Fublo5VGVsY1RHVTF2dEFuZFc4b2hJeVZVQkE2VjhnSWcyeFA0XzdDT01vb0pTYXNxX1VaTEhLMHVnWURqMVV2WU9RakRGMjhGWTJ1NDBYUmY4b2NwN0QtYmFXSmI4VUZiOFMyTkVralV5N1hkZF9DMXUzLVRrc0dqSGZ4NG13ZkpXR2YtUWJQdHM5dGdSWC1Yb01GcEVweHV6X0JWUGVKbFdhQ3FqaUptSVVuRTl5ZnU3WVNURVhubW1RdnowZVZLM29fZlZPa0VaZkYwVEFLbmNtcVpVNGZ5bXFqU0Z5MDFQMmRLUUEzZUd5Y3Mxd3pqSk9lbWtfUi1sRE9XaGc?oc=5
+2. ⭐⭐ Gold Price Forecast — XAU/USD ($3,595) $3,850 Upside Target on 5.03% Yields and 85% Fed Hike Odds _(TradingNEWS · +2 similar)_
+   📊 Gold ↔
+   https://news.google.com/rss/articles/CBMivwFBVV95cUxQNV9uMnFmSm5jSEM5dWZNU3BmbldoME96dXFHcWF2YWRETHhGc2s5eXZIUlVrZ2dBRUc2SGlLbnotVFBwRFZFT1Y1WG5JQkpLbElZampGWWo4T21LNTYtT3R1Y1VTV1hGcVFYempFVEswVTNwTTE1MW1kRHhWZC03ejJRY3hrcm5nMDFYTmQzaXlXdjM3MVd6Ums2SHBxVmd6Q2VZSkVNWURKYTVoUFJFTzFrakFEZEk1Z1ZRRUE5cw?oc=5
 
 *🛢️ Oil & energy*
-1. Petroecuador resumes crude exports through Balao after floods _(Quantum Commodity Intelligence)_
-   https://news.google.com/rss/articles/CBMipwFBVV95cUxNekdYS3hIMUxIME5OQ1Q3QkhBdFpLOFF2eC1jeEJPeGp1SWpsZC1pZXlrekxyUVN2OUM0VkYwamVGY29vNlRTdkN0QXliemJNQ1dQa3l0MmZwLWFkNWZPcDVfZWI3WlZEYWswYm1MYnkzYVB2b1U0VUV4U25HTDBHeFpFbUtsbzNLTjBRQVZtcHVLYXlrUXB0VXJaSl9OQXJ5S2RrZ19YTQ?oc=5
-
-2. Oil Futures: Crude prices steady, mixed signals on Mideast turmoil _(Quantum Commodity Intelligence)_
-   https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUtVZjYxcVRLVjNlTkVMR0ZWY0Q0NEhISERSWmZBSjJPZDdpRzVqaUhNemxyZ0REeEpCV1dmaGszUU11X3ZLcHBpNW40ajQtY0Q4MGlDM2hjQmRuenZwUEx2bkgxNHlJcENYTEpydlI2RVB2ZEZ2dF9BY0ZYSjBnS0FxMFVzTXlFX2dxRUNVcmc1TzhyckRiTzhvbnhLeDR0aFJUOXl0UU5rMzQ?oc=5
-
-3. Crude Listless as Washington Opens Back Channel to Tehran, Brent Set for 40% Annual Surge _(BigGo Finance)_
-   https://news.google.com/rss/articles/CBMidkFVX3lxTFA2Nlc1bzV2UlRnNG5Jc0Z5c0JXOUp0dXVNNlhPR1F4dll6SzhSY01VeWsyTzJ3NE0yY1YzUF9KdDR4TXRHMVdVVFZXekhrYmxXZ2dRbV9oYTNxVlR0V0l4NTB0S3FKVkpJNGU2dHFmSFFBZWRCLXc?oc=5
-
-4. Ajay Bagga On Indian Markets In 2027: Why Crude Oil & Earnings Will Drive The Next Market Move _(Business Today)_
-   https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMUxCejZCeDJYclUxRWdmUG9FakxCaEJIN1BSemhSeU1iZWJzdFR5OXgxc19paVhMV2syR2hTUzNrRWN2ODZKN0VDSjR0WEk4M3ZSS2FlTW9fYXM1X0o1WGx6UnZleG9zZlVBdWM2TEY2M1E3VXpmUXZBYVQ3LUxQdEh1MjNQVlVabEpxN0lkT3NkbDJ2SVRXTVM2aE93a1FHZkRGczFHVXE0eWpLQWlCOEx5M1hTOUpMY3JxVEx5YjdlZ2pPTTQyM2VzR003XzNLeGFYdjNFd3I2RWpjbWFXdjlTVXZ6N2FIRHRNQThkWDU3SXBEZnfSAfsBQVVfeXFMTTlwb2RGdENMQUZvelVuUWdVWnZ6eVBHQ3NwQnNTNlJyMmRGQ0diZG9ibjZZcHp6cDJlWGx2bGZoYmpVZVNDX2hxWldydlJlVWpqbjJXei1IU1Ywa3ZuUW5fLWNrdGNCcUI4LVFsSkRFa3dGSkJUMDdZWWdNemcyTnVFTERLYnQyNnBYYzhtUHNrZC16OHdLRkR6ZlppSWRHS3hIRmZ3amFjc3hwU09DUEMtUlFlWHhwM3VKeHVPQ0VoZEgydUl3bGhWRGs0UE55dmx0eUttTWZRUTcxZzVSamgtV2MtX0pYMHMyR3JZMklmSjBNSEw5aEFpeTg?oc=5
-
-5. Brent futures edge lower as hopes of US-Iran talks offset tanker attacks _(investing.com · +2 similar)_
+1. ⭐⭐⭐ Oil prices settle lower, shaking off US strike on Cuba _(investing.com · +5 similar)_
+   📊 Oil ↓
    https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234
 
-6. Oil prices hold near $91 for Brent and over $81 for WTI as year closes _(UkrMedia News)_
-   https://news.google.com/rss/articles/CBMihgFBVV95cUxNUDNLWEN3R2RpSng2OHNNMU1EeHBKQ0tlUXVBWmhKRUNFWmxMODAya0hXUWhfTnRSQmZZdmVNNVROWUdZYTU4Smp3WnRWRXpLVUJJYjZXdGI0OUYwZFB0MGQzNWltV3hJM20zTVZqM2R1T3V0bEkxaTdXZDFtM1U4ZnNSaXJ3dw?oc=5
+2. ⭐⭐⭐ Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength _(Barchart.com · +1 similar)_
+   📊 Oil ↓ | USD ↑
+   https://news.google.com/rss/articles/CBMisAFBVV95cUxON0ljTU5xNDFRekFkMFdpUmNldWJjeVoyZGNydmNiSHJqSzh4Z3N3aHU4NFZtX09POTBYMFVCQVJQdWlybDFXbm1RZW1CYV83aWtFRi1TTDNMbnMyMVZ6Qk9lQzdKMC1BTlMzRnJOSmRXZnE0Ym00ajhPRFZyVGxVUndlM2dvczl5dm55NmotV2thNUg1MlpnSV9rVm1ZZlR3eXpBSnpBQjhBZnRLWTVVRg?oc=5
 
-*🏛️ Politics & geopolitics*
-1. Global oil prices dip slightly on US–Iran diplomatic hopes _(Daily Observer)_
-   https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oWmVKbnpvQi1XU1NROUpaai1ScV9Za3pSTG0tX1NPZ3FIUXhCNmU1X1Q0aW5GQ1hMbXJfQldTQ3E0MFNYbEJCcG13?oc=5
+3. ⭐⭐ Speculators bought much more Brent than WTI, Rory Johnston notes _(Traders Union)_
+   📊 Oil ↔
+   https://news.google.com/rss/articles/CBMiigFBVV95cUxOanBCMi1mampJTzNaWkpybG5WdEdFbU1oZkZNWnZua0FhU1lybzNsVkJlWlcwREdJYWNFNFJLMUhwQ0FzcnFLZ0g1RXBYTl9UWFk2bDBJTGN5eUp4LWVnWHFIR0NMT2x4YWt3WlNHWG9BR2YyYXVtS1hnb1FueEZJRmlud3QwYjY2ZHc?oc=5
 
-2. Markets Brief: The Market’s Best Stock Is Up More Than 750% in 2026—and It’s Not an AI Trade _(Morningstar)_
-   https://news.google.com/rss/articles/CBMivAFBVV95cUxPVEhDanlKd2Y0T2tlNW96aVRGRnB1R2c1djhyZS1KVGs5aG01Vm1nNGVOLUZ0TVZ1eTlrR08tVElMNEU5UmpKVk5TTDNsbHJQVXhaalBfMFRScXBhWFJEVEYxRnZhWEwzWmtpRU9KRU5EbE1HU2xlbFE0NU5XWkw1MDYxbHpqVGFwUGZFZ0hva2NGSC1oZEk3cW8wdjF1NHpzbnJLclFNY2lFY24xSlhCT19tVUZXN0N1TkJRUQ?oc=5
-
-3. Iran Army Navy: Three Violating Oil Tankers Catch Fire in Eastern Strait of Hormuz _(ISNA News Agency · +14 similar)_
-   https://news.google.com/rss/articles/CBMipAFBVV95cUxQQTg5VlBVcElpb09kWDlKUlN2QVhmeVBDc0NJNW5fbV9rUUJZWVJhcWo0ZENHS2Ezd2IzZWNsQUVlRVVSNHZLbzNITF9KaV9qTTJuLUM4a1ZCNEFPTWJ2WUxGNy1JQjRmN0dzNldMb2xiTkJCSWRQWHdJWTMyRDBBbkg3alpQcFhGei1aTGVLQ0NXcmNlcnY0Sll1emNvd3FCaEJHNtIBTkFVX3lxTE5VQ1B6OWxjbC04bzBoeUlvc0VVTU5NbWlBbTgyYkIybzhTNXNnODJ4SktSdFU4WkFnN1BwWXhIcnE2U3pObnY3S3RLMWUzZw?oc=5
-
-4. Aena credit rating: S&P assigns AA- with stable outlook _(Travel Daily News International)_
-   https://news.google.com/rss/articles/CBMid0FVX3lxTFBOVTF6VmZXY1p4bUFuWjR1Yy1VM3MtOWhLM2xTWmZsNXJYSTRYcWhqWVVYUy1aV0ttY1pMUExQdWljREI0Uy1xY0dvdVdvVUxSRkNKOWhYYVM1dmZlWU9CT1d3emsyQ1dWSjFMSkh2bkoycGJHOTBv?oc=5
-
-5. How is Iran exporting oil despite the US blockade? _(https://dailyasianage.com/ · +1 similar)_
-   https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjZZZndKQTl1cWpUR2w1Ni13VGRfNmhSSy1VbG5WTll3VzY4bVpOenNyTHJpVEFYSlZmT1dmN3c2bVZRdHlxdWxhYzVKUDdEZzNWSEdJbU1oQ3cyb2ZDZ1lfUWltaHhMcWcycmZxdk5KWEl4RTVMQkQ5U0cyeS11VndJeFpheWxkNloxZEg4NUM?oc=5
-
-6. Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal _(The Economic Times)_
-   https://news.google.com/rss/articles/CBMi-wFBVV95cUxObFpPTk5QR0V6UWJxNUdOREw0bmZya2d3WmNiTlExSzFzQ1BKd25rM196NG90OXMzZGg4U2N1XzJKdHZDQmw4bndoOWh3blpBUGhqTEFxN0VoSExQZXc4RGRCbUZLZkdJR0tTRV9JTFBzakNocndyc2kwMWp2NVNiWVY1OE9KdWJhUkg0Y1pIRjZXRjlfSTBGRUVKODVDajg1SHNGVXlRb1RidDMyZHB5bTN5Wkl3UkhzejRraU9mVFpSemV1bXhRTExRZnlCUTJJem5BRTV6cEFsNUliUkN0QVVpV2EtZ0JTa09NX1RNcTJxbWVsUkxKbGowTdIBgAJBVV95cUxQUDRzUHZWby1BQVhhZkM4MzNWZWlDLTJjc0Y1RlJELTdvMVpfSzF0RGlpOVRLeFdQYlNFQmVWaDVnWVhYeTN4NVJlZFpVdEp5M0ZvRkxsRE9rNDY3QVBnMmp2R1hkcE5HSmxGV09DN2pYa3o1RlZBN1Uzd0tuTDNDeUJpNGU0RWlzakxzVzJYeEU1cklja1ZKclNFN2tLc25GeXRxcEQxZTM4ZkNUWGpUSjhtRHpjY0JFTFpHZmpDSnY4emNaSFk0V0JJMTV5aTVyRTNpNWx3T0wzdDQyUHB3TE44dDlaQnpLWWtsNFE3ZjRtcTdjbWFOX0lEcm1TZW41?oc=5
+4. ⭐⭐ U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump _(oilprice.com)_
+   📊 USD ↓ | Oil ↔
+   The U.S. goods trade deficit hit an all-time high of $162.7 billion in November, the same month crude exports from the Gulf Coast slumped as high tanker rates drove away Asian buyers. The gap between the goods the U.S.…
+   https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html
 
 _Sources: Yahoo Finance, Forex Factory, FXStreet, Investing.com, OilPrice.com, Google News. 🔴⚡ = top-tier release (rate decision, NFP, CPI, PCE). Where several outlets report the same event, the most trusted is shown. ⭐ ratings and summaries are AI-generated. Information only, not investment advice._
