@@ -1,102 +1,98 @@
 *FX • Gold • Oil Brief* | Daily
-Thursday, 31 December 2026 • 12:26 AM NPT
+Thursday, 31 December 2026 • 01:06 PM NPT
 
 *📊 Price snapshot* (vs prev. close)
-DXY: 106.96 +0.14%
-EUR/USD: 1.0604 -0.67%
-GBP/USD: 1.2709 -0.54%
-USD/JPY: 162.36 -0.14%
-AUD/USD: 0.6475 -0.61%
-NZD/USD: 0.5354 -0.52%
-USD/CAD: 1.4430 +0.56%
-USD/CHF: 0.8687 +0.46%
-EUR/JPY: 172.14 -0.81%
-GBP/JPY: 206.32 -0.68%
-AUD/JPY: 105.09 -0.77%
-NZD/JPY: 86.89 -0.66%
-US 10Y %: 5.062 -0.04%
-S&P 500: 7,330 -0.86%
-VIX: 16.74 +7.65%
+DXY: 107.06 +0.06%
+EUR/USD: 1.0589 -0.38%
+GBP/USD: 1.2696 -0.29%
+USD/JPY: 162.43 -0.19%
+AUD/USD: 0.6491 -0.07%
+NZD/USD: 0.5336 -0.49%
+USD/CAD: 1.4413 +0.01%
+USD/CHF: 0.8705 +0.30%
+EUR/JPY: 171.95 -0.57%
+GBP/JPY: 206.21 -0.47%
+AUD/JPY: 105.39 -0.28%
+NZD/JPY: 86.63 -0.67%
+US 10Y %: 5.056 -0.16%
+S&P 500: 7,331 -0.84%
+VIX: 16.82 +8.17%
+
+*🧭 Market picture*
+USD & majors:
+The DXY trades at 107.06 (+0.06%) near March 2025 highs, underpinned by Fed meeting minutes revealing a strong lean toward further rate hikes amid heightened inflation concerns. Major pairs are pressured, with EUR/USD down 0.38% to 1.0589 and NZD/USD falling 0.49% to 0.5336. USD/JPY sits at 162.43 (-0.19%) as the yen approaches intervention levels alongside reports the Bank of Japan may be forced to tighten in 2027.
+
+Gold:
+Gold is heading for its fourth consecutive monthly loss and an annual decline due to the hawkish Fed outlook. Long-term structural demand is expected to lift bullion to $4,500/oz in 2027 according to Deutsche Bank.
+
+Oil:
+WTI rose above $79.00 following fresh Houthi strikes in Saudi Arabia and the explosion of two oil tankers near the Strait of Hormuz. Price action remains balanced against supply data showing crude previously dropped 2.80% after US stockpiles jumped by 8.5 million barrels in a week.
+
+Risk mood:
+Risk sentiment is subdued as the S&P 500 fell 0.84% to 7,331, the VIX surged 8.17% to 16.82, and the US 10-year yield dipped 0.16% to 5.056%.
+
+Political risk:
+Escalating Middle East tensions via tanker explosions near the Strait of Hormuz and fears of a fresh Iranian attack threaten regional energy transit, channeling upside into crude and the dollar.
+
+Watch today:
+- Zero scheduled calendar events over the next 24 hours.
+- Japanese official response and intervention risk around USD/JPY 162.43.
+- Ongoing geopolitical security developments regarding Middle East tanker shipping and Iranian actions.
+
+*🔥 Top-rated stories*
+⭐⭐⭐⭐ WTI rises above $79.00 on fresh Houthi strikes in Saudi Arabia _(FXStreet · +2 similar)_
+   📊 Oil ↑ | CAD ↑
+   https://news.google.com/rss/articles/CBMipgFBVV95cUxNTUhJdXJiMklyQ295V0FhY2gxTm5oRGRxTE5XdHhDUTlkY3EyVEFTc2w3eGhWdkF4WURBM183SkV3SWhKRVJZcGVSTmRqd1pDT040VFEzSG5iR2FBbU1FS1l2NFlzNDRMVjdEZDdUQ0NxQllaN3B1OTZTM0QzMWdXdzVWcW90U0wzS1EtZ1JjM1A4OGVYVzdiQ1BZczE1SnJ0OWV3NWxR?oc=5
+
+⭐⭐⭐⭐ Oil rises on fears of fresh Iran attack _(Financial Times · +12 similar)_
+   📊 Oil ↑ | Gold ↑
+   https://news.google.com/rss/articles/CBMicEFVX3lxTE8zSTREUFNvSnJoTDF4dkpKRVFCalBwQXdsT2JtTnVwOEZyVmVHZkd5b1d1WGxKWDJZSlQzMFdYNGYtZTJtWFl0eG1GdjhaRDVJZ3p2M3p1OHg0WTFVUmhUTTRZQTUyZER0Z1QyTEV2VU4?oc=5
+
+⭐⭐⭐⭐ Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern _(Reuters · +8 similar)_
+   📊 USD ↑ | Gold, EUR, JPY ↓
+   https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5
 
 *🗓️ Next 24h — key events (NPT)*
-🔴⚡ Thu 12:45 AM — USD FOMC Meeting Minutes
+No high/medium-impact releases scheduled.
 
 *💱 FX & central banks*
-1. Treasury yields rise for second day as investors brace for Fed minutes _(investing.com)_
-   https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181
+1. ⭐⭐⭐ Trump imposes 15% tariff on refined copper imports from January 1 _(investing.com · +6 similar)_
+   📊 AUD ↓ | USD ↑
+   https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443
 
-2. European gas edges lower near 4-month lows yet caps best year since 2021 _(investing.com)_
-   https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274
+2. ⭐⭐⭐ December PMI Non-manufacturing:Business Activities rises to 50.0%Forex - News Content _(AASTOCKS.com)_
+   📊 AUD ↑ | CNH ↑
+   https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWVuT29VOERwSHdfM0xtbDhxczlRVW83Smh4S0ZrN2pPQnF4cGI3dThLZzBqR3p6dTJ4ZlhFLXJyZ2NmR2FXYVhOcTBCa3BacFN4Q2lPbkFXVFJLZE5PbGZyRURvQTFVbDVaOWo1bEdOMnlpcTNFMWhIRDlTcGlzZXRXWmNIZ19fWl9NMzJYR01oVHdrWDVaTkkybw?oc=5
 
-3. Dollar hovers near 22-month high before minutes, on track for decade-best year _(investing.com · +2 similar)_
-   https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083
+3. ⭐⭐ Bank of Japan might be forced to tighten in 2027 more than forecast _(The Japan Times)_
+   📊 JPY ↑
+   https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHhKQzdFWmh3N3A1SE9iS24yWDB1TVNtS3liWUFwbWJlWElqZE5pMmtiVlNNbHlUTURPR29oRXJXcFBrN0RJVklYbUxJeUJ2ekVOVGUtTk5NZjlCMjBOX3NFNVdFZ1h3Y1RlVzNBWlFEQlg3X1kzSmFoN3FQMUwtTFNFZGFHOE0?oc=5
 
-4. Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets _(investing.com)_
-   https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186
+4. ⭐⭐ US Dollar Index (DXY) sits near March 2025 high, around 107.00 amid Fed bets, Iran risks _(FXStreet)_
+   📊 USD ↑ | Gold ↓
+   https://news.google.com/rss/articles/CBMixAFBVV95cUxOZU9vSDNvMDZYWXpKLUVpaHROQUhYUElNU3paVDNJODR1aDl4eGl5a3JLYnU0M2VtZlRHNHprY2wxZmx2Rm90WDh0Q0hvSE9qX0x0eERCUnVoZ3hlUzUybXExeXBaQ3pMdHplNjJlVHdrSnljU0RTOVV3VUNyekpSSEx1bWRjd1MyTVMyY2daSS1NcEtobkJPWFN0Wm1DNlpYb1ozMmtZOEhJQjhBcG40WWNYbVhoa3JEYUlXQkhUaHBUMTBK?oc=5
 
-5. Tanker hit by projectile at Saudi Aramco refinery, UKMTO says _(investing.com)_
-   https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086
-
-6. Dollar holds firm as Cuba strike and chip dispute rattle markets _(investing.com)_
-   https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733
+5. ⭐⭐ Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention _(investing.com)_
+   📊 JPY, USD ↔
+   https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458
 
 *🥇 Gold*
-1. Gold Price faces 17% annual loss as Fed minutes come into focus _(FXStreet · +3 similar)_
-   https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUW5yNTFqaUVoMFkwTjVvT1NSRm1obVFEUXlGZFplUmEwQVpvWW0zdHRzNGU2ZGsxcU8yeGxlV0t0d2psX1VObEFiRHhTbFBib091T1NndUpzYmJpY3ZaVFdGY0NZc2wzeEF5MDZFYXRIM0hYSWw2MDRKX2VPd0F1bW1OY3ljQ0IwcVR5VnlkN2ozenlRTV9pcHk2bmxvblF0ekcwOWtOT3E?oc=5
+1. ⭐⭐ Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop _(investing.com · +10 similar)_
+   📊 Gold ↓ | USD ↑
+   https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418
 
-2. Gold falls as dollar firms, traders eye Fed minutes _(Reuters · +2 similar)_
-   https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5
-
-3. Gold price in India: Rates on December 30 _(FXStreet · +10 similar)_
-   https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHU5UDV0LUxVTF9QOXI0SmZ1dUxpVFdxTEplWXNBRF95blhuUHNZMzJ3VTVMWnlsQmF1WWJwVXhUemsxNGtGYU9JRjhOT3czWXBsTUs2LVZKZGNFRDVqZ0hxcG1uNXlWNm1nOUtiUGkta1V2cWZlRVlIZVd3MmVHRm5IWEZMVFZhNVZrTnhtSUNjU0xieWFpTlhMb3lBdjBYY0c1MS1n?oc=5
-
-4. Gold News: Gold Price Struggles with Firm Yields and Dollar as Traders Await Fed Minutes _(FXEmpire)_
-   https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcFlrS0FXaDJFUkw0ay1MQ3VvMWN3cVQtVzRzRmZvWVppc3hIdHhPSDNYaXZhMTRJWmNMOE5VQVFVRVI1RWZVdGQ5cFE5RkViZXFCNTV4dHFaa0wybFItd3BrYXJ3NktzSDZ0a3FEWHJpQmxJeXFaNWUtN2U2aV9TZ0VkM0lrR183TnNLU1RZcE1SWmE4Y2UxVERzcjhuMDRGYTlvMnZLeHFWNUd3ODZHdnZ0RTgyYjJEenNVYkhCSVYzUHBrTHdpY1BycjA0eDVsR3VEaQ?oc=5
-
-5. Gold price forecast: Rebound faces resistance at $3,570 _(Traders Union)_
-   https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlJIOUFJWHZHSTB5cE40UUMtUC13T3kyelF5R0U5bm1GcWFBc3dyUnJlcDhaYnNGQm5TaGdTbXpQRnJzQVE2Y0FVZkU0R3VtemZHVThOcjhnLWVNZW1PMzUyOWVsRjZXclhyMThUd01INmljYTI4NnZiRWs2am83MmNMd2RYNVVYdVdBZlpxNy0yOGdqWE9GZWVIeFFrbjBkUFE?oc=5
-
-6. Bajus cuts gold price for third straight time _(United News of Bangladesh)_
-   https://news.google.com/rss/articles/CBMikwFBVV95cUxQSzB0dEUweEw4YmNoaERVbmJLYlNNN2t2aFc5MUg0VVFremlJNFFBa09PaWJfRVpOalNYTlQydTg4eEo1bnBNa3lUQkVBMDlIV19zN09pdGl4eUwtN0M4NWFmRlRIOWpEV3YyS1hTMzBIOGd1TW1UcDMzV2hGNjJTUjU2ZVNuSkpNTjNtLWh4RjM5ZjQ?oc=5
+2. ⭐⭐ Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank _(Kitco · +1 similar)_
+   📊 Gold ↑
+   https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEtyeVZiMUFPdmE2Y0tveHhZNzdETDkxXzRya3pJejhTWDJibUtTX3ExVXI5S1lydUUwZnFIdDVtLTdGMk1ydU1TWEpWUTdKWFBGYjlVUG5MSmV0N0dtSkxUaXVtY0JyaWZ2ZFFwaWpPNDRHVlN3TjZwNXNHdDBDcVZvQWVvNWNydFNQSnM1Sjh6Y095Wmx6Nlo5aFoyOHZMM1JjQ1FCYlprYmFpUkJqdWJHc2s4dw?oc=5
 
 *🛢️ Oil & energy*
-1. Oil Slides as U.S. Crude Build Outweighs Houthi Attacks on Saudi Sites _(BigGo Finance)_
-   https://news.google.com/rss/articles/CBMidkFVX3lxTE5Yb1hzelVRb09fVmlidjVFTVpRWHBRWHpkbjhMVzN6TF9abTNFSHBlR3BYZHdXd19oVmY3Q0NYR1pUQkZIZDVHSWNWZ0R1TDFtSU5oT0xpenpGZ1JxYUVsbmlQcGNYbXo1R1pZeXRoUkxKS09wZXc?oc=5
+1. ⭐⭐⭐⭐ Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz _(oilprice.com · +14 similar)_
+   📊 Oil ↑ | Gold ↑
+   Two oil tankers that had used a route through the Strait of Hormuz without authorization from Iran exploded early on Wednesday, local time, the Islamic Revolutionary Guard Corps (IRGC) Navy said. One of the tankers…
+   https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html
 
-2. WTI falls for fifth straight day as US crude stockpiles surge _(FXStreet)_
-   https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlpNSUdPZ1Z0UVc0QTVBQzVjSjdRd2RGTVV4dmhmLThIZkEweWJwUXN5SlkxdUNubkVrTlczME5wU0R4T19tQjJOenI3aXBCM1FVWXVrc1YxeF90ZUQxRkpaWnhWWDhfOUk0VFJJdnNTUUIyTmloU283V0JsTTFyV3JQeGd4M1lkbEdqMlN5S0NyNEhzcTlJUm5JbUNocXczZnpUUFFGOA?oc=5
-
-3. Russia's Biggest Arctic LNG Plant Slows Before EU Ban _(oilprice.com)_
-   Russia's largest Arctic LNG plant loaded a third fewer cargoes last week than a year earlier, days before the European Union shuts it out of its biggest market. Yamal LNG loaded four cargoes in the week to December 27,…
-   https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html
-
-4. Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day _(oilprice.com)_
-   Petrobras has raised output at Brazil's pre-salt Mero field above 800,000 barrels a day, two months after scheduled shutdowns there ended a four-month run of national production records. Mero, the country's…
-   https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html
-
-5. Dangote Refinery received 179 million barrels of crude oil in 2026, says NUPRC _(Peoples Gazette Nigeria)_
-   https://news.google.com/rss/articles/CBMiowFBVV95cUxPUHJNcjdmb19PWDRlVFNMUGNnalpfdTd6WndsTUJINWZWeVd5eG0wT1lQRVVqcnZpcFFNeUdXenlFRUZsV0x2VGVsTkdJbk1KeTdVcWd2eVQ4b0taQjA2S3BkV1pxZVR2R2NSNWl5bHM2STBXeWxDa3RLTGQtNzRjQWVDbnB1Znh3V0Z0d1FwRnJaZGRBT19ST3Z3ZzJHbnNpZDBR?oc=5
-
-6. NGL Energy Partners agrees to sell 550-mile Grand Mesa crude oil pipeline interest _(Pipeline and Gas Journal)_
-   https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTHZwazI4QWJiMlQzbUtyallndEcyRkVpVF9tQ2hubTAwQ0JyQktkU1dvQWU5VnFSdnE0WHhOOTltNzloaTdjZWdhSzNuUzlZR3RuRHpPeVY5Q0FUYVJnemRVNm1uS25SSlhzY2MtNmZXVnhpbUxfZ25PTW5iMzRUNk91VC1IZzN0ZWJWZFZKTTB4RTJmeWNoY1JrU1BGcTJKNlU1TWZPa3NmSG1uTXFhNUd6bThVMnNWUW5NdVhteEo?oc=5
-
-*🏛️ Politics & geopolitics*
-1. INSIDE TRUMP’S DECEPTIVE WAR ON IRAN _(The Washington Post · +1 similar)_
-   https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5
-
-2. Dollar to rebound even as RBA breaks with its global peers _(AFR)_
-   https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGVwR3lLWWFYRGxTeWFnbE9OTzRVMjJuTVBMNG5aT0pUYlNkT2h2TjRZUmoyQTNrTDlVdGd2bjFoandaOVJ0YWRQTHBmUjdHbkNzMjZYNnc2M3M4dGZ2NXBUdWRHOVAwcEdPSlM1cnJjaU9PTlJiUnRWb1Z4UGJGT2FhcW1LMzd5a0k4MWpxdVFUREl1Xy0xbXJlVEk0ZzhfNmxJNlVBdVlpWU5EQVVfdHNYQ0t0Zw?oc=5
-
-3. Ukrainian arms exports surpass pre-war levels and reach NATO markets _(RBC-Ukraine)_
-   https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGtWVEoxekFEOS1wdjJBMWE5YzZrV1ZyU1BVTWFBaDI3T2w2MkkybTJQQzZjUXpSbHE4MDFRSnYyUVRtcmk5S1dDc3ozY1F5UHdMTENZSDY4RHBGSV9PeW1WWHBCR2lrQnVxdmtKMHQ4dVRia2dvbnV1ZmFPTC1nbDF5QUZweWY5SkM2VkZjTjZadDV4Tk9ZUw?oc=5
-
-4. Russian-flagged tankers carry 43% of shadow fleet oil exports – KSE Institute _(IntelliNews)_
-   https://news.google.com/rss/articles/CBMipgFBVV95cUxORERYdlFiMnNwWmw4OXpUaVMxaV9PTkNRbEVkVTk4UGtIN1NBTWVpb21MeS1neWVUaGU4ZVVzWWQ0c2t4cUJXQlJNLWtjbDE2d01Cc1hqSVpRWHQwUGtVM1RzR3haRFh1dzRFc0VHYXhuSnJ4amtnamtvel9NeVFuYnU2aUxKeXgyMkdHdEQxcDhSUFZ1SW8tb0ZBVWtZMlhKakVXeWpn?oc=5
-
-5. Van Zandt County to hold workshop on courthouse project _(KLTV.com)_
-   https://news.google.com/rss/articles/CBMiigFBVV95cUxQWktwQUt3ZlpWUnhuLXlQd2Vybi1yS3o0dTNockgxOEtDSUhLaC10SVI0T1o5bjlOUFlpdFZpaGxoZ3lMT3NOQ1p2VEg1b2FiUHhfaHdZbWFkT2gwS19oNXhjNkY0dkd2RVZhVURFNmRHb20xbEM2dDFoYm9Pc2Frc1BaNkMtYnhDLUHSAZ4BQVVfeXFMTl95bEdZYi1PSW5ITUtSWU81V08xTmtpcEZaaEdCRl93Mnl2TVAzVUdlTGthMkNIQ0NESmJidlg4YkJCcHhtRU4yVUlLczhnWEVVZ2dsXzR6VmRMN1lrODhhcGhhMk1iMWJtZnYyUWdpTUpQV0FiYklhbkFnSHptaGFsdzBab3JYaGdPSV8xZFQ3bi1oTl9za1RWRkFUNXc?oc=5
-
-6. Putin's Oil Money Fuels 4X Surge in Rupee Trade | Russia's Surplus, India's Jackpot? _(Firstpost)_
-   https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeU9feV9sRzI3amxpRXloM1R1a3RxUVBwcE9JRWdla1JFTjJmSEVvSnllUUtJSGtaWTBkVUd4TGNDeUJBc19vUUJ6Q0V0dl9FOFZGSFFER0VSMzNKLW9VUUVZLVlnOXV0YmY5c21LQ3pOeGMxemx4TFh1VzdRS0E1eDcxNW9lM2EwQmdkTExpUWdocDAtTllHNnRaYWxBZlMzTWg1OXpCYVk0NXd4NzJDR3hHb0ZJQkNDNGtDSkVLSUdZNGxrVDh4Wk8wNXNaaUxIVC03ajhqaw?oc=5
+2. ⭐⭐⭐ Crude Oil Drops 2.80% As US Stockpiles Jump 8.5 Million Barrels In A Week By Kedia Advisory _(Investing.com India · +4 similar)_
+   📊 Oil ↓
+   https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbUZPdks4TGhobzhQcHNRNFAyV2FzYjFpRmo3dkpfaEVNT3hOOGhpY1dsV3lVZ2hKMmxYTlh0c3MtNXRrTXRzZ01fbXlOOTFqMUQ3LXo1ZXBYQ1R4eUsxZU4yT2ZURjI4QXBaSzVKLTMwXzhCXzZmbHRlcW5xZmsxTF9BdEFxczRzc0hfdERHc2pWR3FOOFJnM2VJZF9yX3FKdWNPOF9YTVdfN0xhT1RvV00zU0tQMXIwa1N4YkdCb0tQcHM?oc=5
 
 _Sources: Yahoo Finance, Forex Factory, FXStreet, Investing.com, OilPrice.com, Google News. 🔴⚡ = top-tier release (rate decision, NFP, CPI, PCE). Where several outlets report the same event, the most trusted is shown. ⭐ ratings and summaries are AI-generated. Information only, not investment advice._
